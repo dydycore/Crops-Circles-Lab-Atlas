@@ -4,12 +4,24 @@
 
 **Explorer les motifs, retracer les preuves, comparer la géométrie.** Un projet indépendant de recherche mondiale sur les crop circles et les agroglyphes, créé par DMTeam / Mystex.
 
-[**Télécharger la documentation du projet**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
+[**Démarrage / Installation**](#démarrage-et-installation) · [**Ouvrir le starter**](START-CROPS-CIRCLE.html) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
 
 | **4 330** motifs | **6 360** signalements | **57** libellés de pays | **444** références de recherche |
 | --- | --- | --- | --- |
 
 État du projet au 22 décembre 2026. Il s'agit des comptes du catalogue de travail, pas d'un recensement mondial ni d'une authentification de chaque cas.
+
+## Démarrage et installation
+
+**CROPS-CIRCLE est une application HTML portable**, sans installation logicielle obligatoire. Le dossier complet sera distribué séparément sous sa licence applicable; la documentation publique seule ne contient pas le catalogue complet.
+
+1. Obtiens le ZIP autorisé dans les [versions officielles](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) dès qu'il est disponible.
+2. Décompresse tout le dossier `CROPS-CIRCLE`. Conserve le HTML, le catalogue documentaire et les planches PDF ensemble.
+3. **Windows :** double-clique sur `CROPS-CIRCLE.html` ou utilise le lanceur Windows fourni. **macOS et Linux :** ouvre le HTML dans Chrome, Edge ou Chromium.
+4. Le [starter](START-CROPS-CIRCLE.html) ouvre la vraie application locale si le dossier complet est décompressé à côté de lui. Il ne s'agit pas d'une démo ou d'une autre application.
+5. Les dessins et le catalogue fonctionnent hors ligne; les sources web nécessitent Internet. Sauvegarde tes variantes avant de changer d'ordinateur.
+
+**Droits réservés :** consulte la [licence restrictive](LICENSE.md). La consultation personnelle non commerciale est permise; les usages commerciaux, la republication des contenus originaux protégés et la réappropriation du projet nécessitent une autorisation.
 
 ## La vision
 
@@ -71,6 +83,6 @@ Ces outils permettent l'exploration créative; ils ne constituent pas des observ
 - [Sources et crédits](Documentation-publique/SOURCES.md)
 - [Comment contribuer](CONTRIBUTING.md)
 
-Signale une erreur ou une source en créant une [issue](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new). Indique la date, le lieu, les références, les preuves et les incertitudes. Les corrections documentées et les fabrications humaines confirmées sont aussi importantes que les nouveaux motifs. Les images de source restent attribuées à leurs auteurs; les droits des tiers et la vie privée sont respectés.
+Signale une erreur ou une source en créant une [issue](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new). Indique la date, le lieu, les références, les preuves et les incertitudes. Les corrections documentées et les fabrications humaines confirmées sont aussi importantes que les nouveaux motifs. Les images de source restent attribuées à leurs auteurs; les droits des tiers et la vie privée sont respectés. Voir [LICENSE.md](LICENSE.md).
 
 **Ajoute une étoile au projet GitHub pour suivre son évolution.**
