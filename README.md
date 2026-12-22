@@ -8,7 +8,7 @@
 
 An independent international crop circle research project, historical agroglyph archive, geometric reconstruction studio and evidence-based reference for the study of mysterious field formations.
 
-[**Start / Installation**](#install-and-start) · [**Open starter**](START-CROPS-CIRCLE.html) · [**Public sources**](Documentation-publique/SOURCES.md) · [**License**](LICENSE.md) · [**Download project documentation**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [**Français**](README.fr.md) · [Report a correction](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
+[**Start / Installation**](#install-and-start) · [**Download full application**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip) · [**Windows launcher**](START-CROPS-CIRCLE.cmd) · [**Public sources**](Documentation-publique/SOURCES.md) · [**License**](LICENSE.md) · [**Download project documentation**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [**Français**](README.fr.md) · [Report a correction](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
 
 </div>
 
@@ -22,15 +22,47 @@ An independent international crop circle research project, historical agroglyph 
 
 ## Install and start
 
-**CROPS-CIRCLE is a portable HTML application, not an installer.** The official full package will be distributed separately under the applicable licence. This public documentation repository does not contain the complete application or private catalogue.
+### Quick start — Windows
 
-1. Obtain the authorized portable ZIP from [Application releases](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) when it is available.
-2. Extract the complete `CROPS-CIRCLE` folder, keeping `CROPS-CIRCLE.html`, the documentary PDF and the visual plates together.
-3. **Windows:** double-click `CROPS-CIRCLE.html`, or use the included Windows launcher if supplied. **macOS / Linux:** open `CROPS-CIRCLE.html` in a modern Chrome, Edge or Chromium browser.
-4. From the public documentation folder, [START-CROPS-CIRCLE.html](START-CROPS-CIRCLE.html) opens the local application when its complete `CROPS-CIRCLE` folder has been extracted beside the starter. The starter is not the application itself.
-5. Catalogue and drawings work offline; linked web sources require an internet connection. Keep the application and its PDF files together. Save personal variants using the application's save button before switching computers.
+**No Python, Node.js, Git, administrator privileges or installation required.**
 
-**Rights:** This project is proprietary; see [LICENSE.md](LICENSE.md). Public viewing and personal non-commercial reading are permitted; redistribution, rebranding or commercial exploitation of original protected material requires permission.
+1. [**Download the full application ZIP**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip).
+2. Right-click the ZIP → **Extract All…** and open the extracted folder.
+3. Double-click **START-CROPS-CIRCLE.cmd**. The real application opens in your default browser.
+4. To use Chrome or Edge specifically, open \`CROPS-CIRCLE/CROPS-CIRCLE.html\` with that browser.
+
+### Install with PowerShell — copy and paste
+
+Open PowerShell and paste these commands (use a new destination folder if you already have an older installation):
+
+\`\`\`powershell
+$zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-2026-12-22.zip"
+$dest = Join-Path $HOME "Crop-Circle-Lab-Atlas"
+Invoke-WebRequest "https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip" -OutFile $zip
+Expand-Archive -LiteralPath $zip -DestinationPath $dest
+& (Join-Path $dest "START-CROPS-CIRCLE.cmd")
+\`\`\`
+
+### macOS / Linux
+
+Download and extract the same ZIP, then open \`CROPS-CIRCLE/CROPS-CIRCLE.html\` in Chrome, Chromium or Edge. On Linux/macOS, you can also use the terminal:
+
+\`\`\`bash
+curl -fL -o Crop-Circle-Lab-Atlas.zip " https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip "
+unzip Crop-Circle-Lab-Atlas.zip -d Crop-Circle-Lab-Atlas
+\`\`\`
+
+Open the HTML from that new folder. (The Windows CMD launcher is not needed.)
+
+### Requirements and troubleshooting
+
+- Chrome, Chromium or Edge recommended; modern WebGL support for the 3D tools.
+- About 100 MB download; allow 250 MB free storage for extraction.
+- Keep the application HTML and the two PDFs in their original folder.
+- Catalogue and geometry work locally; linked web references need internet.
+- Back up personal notes and variants before changing browser or computer.
+- The GitHub **Code → Download ZIP** archive contains documentation and launchers only. Use the [official application release](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22) for the complete catalogue.
+- See the [application licence](APPLICATION-LICENSE.md) and [repository rights notice](LICENSE.md). Personal non-commercial use only; no redistribution under the project's proprietary licence.
 
 ## The mystery deserves good documentation
 
@@ -46,7 +78,7 @@ It is built for crop circle enthusiasts, geometry researchers, citizen scientist
 
 *Actual application screenshot. The individual drawings are reconstructed geometric recipes, not original aerial photographs.*
 
-The desktop research studio is a portable browser application. Its searchable collection links geometric patterns to occurrence records, families, source references and export tools. It includes English and French controls and can run locally without signing in. This repository documents the existing application and research project. The complete catalogue package is being reviewed for a public release; the documentation download does not contain the application.
+The desktop research studio is a portable browser application. Its searchable collection links geometric patterns to occurrence records, families, source references and export tools. It includes English and French controls and can run locally without signing in. This repository documents the existing application and research project. The complete catalogue is available in the official release ZIP; the repository documentation archive alone does not contain the application.
 
 ### What the application contains
 
@@ -160,6 +192,6 @@ Corrections, documented human cases and conflicting evidence are welcome. Acknow
 
 ## Authors, attribution and rights
 
-Independent project by **DMTeam / Mystex**. The software and research are evolving. This repository contains actual application screenshots, public research documentation; it does not grant ownership of third-party photos, publications, databases or symbols. Each linked source retains its rights. The complete application release is subject to review of its embedded material. See [LICENSE.md](LICENSE.md) for the limited permissions and reserved rights. The future full application requires its own applicable release terms.
+Independent project by **DMTeam / Mystex**. The software and research are evolving. This repository contains actual application screenshots, public research documentation; it does not grant ownership of third-party photos, publications, databases or symbols. Each linked source retains its rights. See [APPLICATION-LICENSE.md](APPLICATION-LICENSE.md) and [LICENSE.md](LICENSE.md) for limited permissions and reserved rights.
 
 <sub>Relevant research topics: crop circles · agroglyphs · crop formations · sacred geometry · geometric patterns · historical field reports · archival research · aerial photography · vector reconstruction · pattern recognition · cymatics · symmetry · UFO/UAP studies · citizen science · crop circle atlas · geospatial evidence.</sub>

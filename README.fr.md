@@ -4,7 +4,7 @@
 
 **Explorer les motifs, retracer les preuves, comparer la géométrie.** Un projet indépendant de recherche mondiale sur les crop circles et les agroglyphes, créé par DMTeam / Mystex.
 
-[**Démarrage / Installation**](#démarrage-et-installation) · [**Ouvrir le starter**](START-CROPS-CIRCLE.html) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
+[**Démarrage / Installation**](#démarrage-et-installation) · [**Télécharger l’application complète**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip) · [**Lanceur Windows**](START-CROPS-CIRCLE.cmd) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
 
 | **4 330** motifs | **6 360** signalements | **57** libellés de pays | **444** références de recherche |
 | --- | --- | --- | --- |
@@ -13,15 +13,39 @@
 
 ## Démarrage et installation
 
-**CROPS-CIRCLE est une application HTML portable**, sans installation logicielle obligatoire. Le dossier complet sera distribué séparément sous sa licence applicable; la documentation publique seule ne contient pas le catalogue complet.
+### Démarrage rapide — Windows
 
-1. Obtiens le ZIP autorisé dans les [versions officielles](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) dès qu'il est disponible.
-2. Décompresse tout le dossier `CROPS-CIRCLE`. Conserve le HTML, le catalogue documentaire et les planches PDF ensemble.
-3. **Windows :** double-clique sur `CROPS-CIRCLE.html` ou utilise le lanceur Windows fourni. **macOS et Linux :** ouvre le HTML dans Chrome, Edge ou Chromium.
-4. Le [starter](START-CROPS-CIRCLE.html) ouvre la vraie application locale si le dossier complet est décompressé à côté de lui. Il ne s'agit pas d'une démo ou d'une autre application.
-5. Les dessins et le catalogue fonctionnent hors ligne; les sources web nécessitent Internet. Sauvegarde tes variantes avant de changer d'ordinateur.
+**Aucun logiciel à installer, aucune dépendance ni privilège administrateur requis.**
 
-**Droits réservés :** consulte la [licence restrictive](LICENSE.md). La consultation personnelle non commerciale est permise; les usages commerciaux, la republication des contenus originaux protégés et la réappropriation du projet nécessitent une autorisation.
+1. [**Télécharger le ZIP complet de l'application**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip).
+2. Clic droit sur le ZIP → **Extraire tout…**. Ouvre le dossier extrait.
+3. Double-clique sur **START-CROPS-CIRCLE.cmd** : la vraie application s'ouvre dans ton navigateur.
+4. Pour utiliser Chrome ou Edge, ouvre directement \`CROPS-CIRCLE/CROPS-CIRCLE.html\` avec ce navigateur.
+
+### Installation en PowerShell — commandes à copier
+
+Ouvre PowerShell et colle les commandes suivantes (choisis un nouveau dossier si une version est déjà installée) :
+
+\`\`\`powershell
+$zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-2026-12-22.zip"
+$dest = Join-Path $HOME "Crop-Circle-Lab-Atlas"
+Invoke-WebRequest "https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip" -OutFile $zip
+Expand-Archive -LiteralPath $zip -DestinationPath $dest
+& (Join-Path $dest "START-CROPS-CIRCLE.cmd")
+\`\`\`
+
+### macOS / Linux
+
+Télécharge et décompresse le même ZIP, puis ouvre \`CROPS-CIRCLE/CROPS-CIRCLE.html\` dans Chrome, Chromium ou Edge. Le lanceur CMD est réservé à Windows.
+
+### Prérequis et dépannage
+
+- Navigateur moderne; WebGL pour l'atelier 3D.
+- Téléchargement d'environ 100 Mo; prévoir 250 Mo d'espace libre.
+- Garde le HTML et les deux PDF ensemble. Les dessins fonctionnent hors ligne, les liens web nécessitent Internet.
+- Sauvegarde tes variantes et notes avant de changer de navigateur ou d'ordinateur.
+- **Code → Download ZIP** sur GitHub télécharge seulement la documentation et les lanceurs. Le catalogue complet est dans la [version officielle](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22).
+- Consulte la [licence de l'application](APPLICATION-LICENSE.md) et l'[avis de droits](LICENSE.md). Usage personnel non commercial.
 
 ## La vision
 
