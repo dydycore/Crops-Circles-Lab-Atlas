@@ -1,6 +1,4 @@
-<img src="Public-assets/site-home.png" alt="Vraie page d’accueil du site Crop Circle Atlas 360" width="100%">
-
-<sub>Capture réelle du site. Photo aérienne : Kecko, Tägermoos, 27 juillet 2009, [source](https://commons.wikimedia.org/wiki/File:Swiss_Crop_Circle_2009_Aerial_(3766687033).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).</sub>
+<img src="Public-assets/app-home.png" alt="Vraie application CROPS-CIRCLE, galerie et export des motifs" width="100%">
 
 # Crop Circle Lab Atlas
 
@@ -18,8 +16,6 @@
 Réunir les observations mondiales, les photos de source, les relevés, les dimensions, les années, les lieux, les attributions et les géométries dans un environnement visuel et reproductible. Nous voulons permettre aux passionnés de crop circles, de science, de mathématiques, de géométrie sacrée, d'histoire, d'art ou de phénomènes aérospatiaux non identifiés d'examiner eux-mêmes les données. Aucun scénario d'origine n'est privilégié; une origine inconnue n'est pas une preuve non humaine.
 
 ## L'application CROPS-CIRCLE
-
-<img src="Public-assets/app-home.png" alt="Capture réelle de la galerie CROPS-CIRCLE et de l'export" width="100%">
 
 - **Galerie et recherche :** 4 330 géométries, filtres par famille, lieu, date, source, crédit et références.
 - **Catalogue documentaire :** fiches, signalements, dimensions, sources, planches et motifs reliés.
@@ -45,20 +41,6 @@ Réunir les observations mondiales, les photos de source, les relevés, les dime
 Ces outils permettent l'exploration créative; ils ne constituent pas des observations de terrain. Les variantes restent réversibles.
 
 
-## Le vrai site Crop Circle Atlas 360
-
-<img src="Public-assets/site-lab.png" alt="Vrai laboratoire du site comparant des motifs du catalogue" width="100%">
-
-Le laboratoire compare **110 reconstructions du catalogue**, par rotation, réflexion et superposition. Cette capture montre le site réellement développé, et non une maquette.
-
-<img src="Public-assets/site-archive.png" alt="Vrai index du site avec 6 360 signalements" width="100%">
-
-L'archive contient les signalements indexés, les filtres, les fiches, les sources et les options de correction.
-
-<img src="Public-assets/site-research.png" alt="Vraie bibliothèque de recherche du site avec 444 références" width="100%">
-
-La bibliothèque permet d'examiner des sources de nature différente et des hypothèses concurrentes. Le site de développement reste privé pour le moment. La documentation est téléchargeable; l'application complète est en attente de publication.
-
 ## Méthode de recherche
 
 1. Retrouver les sources originales et documenter la provenance.
@@ -73,7 +55,6 @@ La bibliothèque permet d'examiner des sources de nature différente et des hypo
 - Banque : **4 330 géométries** et **6 360 signalements indexés**.
 - Recherche : **1 195 notes d'agents**, **1 878 pistes documentaires**, **444 références sur les théories et travaux de recherche**.
 - Registre d'attribution : **241 notices**, incluant des attributions à vérifier, pas uniquement des fabrications humaines confirmées.
-- Laboratoire web associé : **110 reconstructions géométriques du catalogue** dans le vrai laboratoire du site.
 - Nouveau lot : **1/10** géométries candidates validées au moment de la mise à jour.
 - Orientation : rechercher le nord vrai, magnétique ou de grille, l'axe, l'incertitude et la preuve.
 - Continuer les recherches internationales (archives locales, catalogues anciens, presse et documents d'origine), enrichir le contexte de chaque motif et établir les récurrences.

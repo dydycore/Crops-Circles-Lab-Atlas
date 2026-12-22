@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="Public-assets/site-home.png" alt="Actual Crop Circle Atlas 360 website homepage with worldwide crop circle archive statistics" width="100%">
-
-<sub>Actual website screenshot. Aerial photograph: Kecko, Tägermoos, 27 July 2009, [source](https://commons.wikimedia.org/wiki/File:Swiss_Crop_Circle_2009_Aerial_(3766687033).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).</sub>
+<img src="Public-assets/app-home.png" alt="Actual CROPS-CIRCLE application interface showing 4,330 catalogued geometric designs and export controls" width="100%">
 
 # Crop Circle Lab Atlas
 
@@ -32,11 +30,9 @@ It is built for crop circle enthusiasts, geometry researchers, citizen scientist
 
 ## Discover the CROPS-CIRCLE application
 
-<p align="center"><img src="Public-assets/app-home.png" alt="Actual CROPS-CIRCLE desktop application showing 4,330 geometric crop-circle designs, gallery filters and a PNG export preview" width="100%"></p>
-
 *Actual application screenshot. The individual drawings are reconstructed geometric recipes, not original aerial photographs.*
 
-The desktop research studio is a portable browser application. Its searchable collection links geometric patterns to occurrence records, families, source references and export tools. It includes English and French controls and can run locally without signing in. This repository documents the existing application and website. The complete catalogue package is being reviewed for a public release; the documentation download does not contain the application.
+The desktop research studio is a portable browser application. Its searchable collection links geometric patterns to occurrence records, families, source references and export tools. It includes English and French controls and can run locally without signing in. This repository documents the existing application and research project. The complete catalogue package is being reviewed for a public release; the documentation download does not contain the application.
 
 ### What the application contains
 
@@ -85,32 +81,6 @@ The mapped distribution is not a map of proven origins. Reports with precise coo
 
 A consistent catalogue links the pattern to its observation history, identifiers and sources. A date in a catalogue may be the discovery date, survey date or publication date; contradictions remain annotated rather than silently reconciled.
 
-## The actual Crop Circle Atlas 360 website
-
-The companion website is a separate, bilingual research interface built from the project catalogue. These are **actual screenshots of the existing site**, not an imagined interface or a synthetic demonstration. It is currently a private development site.
-
-### Geometry Lab — actual catalogue reconstructions
-
-<img src="Public-assets/site-lab.png" alt="Actual Crop Circle Atlas 360 Geometry Lab using catalogue motifs and comparison controls" width="100%">
-
-The web laboratory compares **110 existing catalogue reconstructions** by rotation, reflection and overlay. The normalized geometry is for visual comparison, not a measured field survey or a geographic bearing.
-
-### Full archive and research library
-
-<img src="Public-assets/site-archive.png" alt="Actual searchable website archive with 6,360 indexed occurrences, source links and correction controls" width="100%">
-
-Look up reports by place, date, country, recorded geometry and attribution status. Open individual records and their source references.
-
-<img src="Public-assets/site-research.png" alt="Actual website research library with 444 references and contrasting evidence" width="100%">
-
-The research library brings together 444 references on field observations, documented human creations, geometry, archives, scientific work and competing hypotheses. This is an index for investigation, not a verdict.
-
-[Download the project documentation (ZIP)](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases)
-
-The application itself is not yet in the public release. Screenshots are from the application and website already developed.
-
----
-
 ## Research methodology
 
 1. **Collect and preserve provenance.** Prioritize original aerial images, measured field surveys, historical records, contemporary reports and first-hand testimony. Record photographer, publication, date, source URL and archive page where known.
@@ -139,7 +109,6 @@ The application itself is not yet in the public release. Screenshots are from th
 | Global coverage | **57** country labels; incomplete and uneven |
 | Documentation review | **1,195** agent research notes and **1,878** documentary leads tracked in the internal research logs |
 | Human-attribution and exclusion register | **241** notices; not all confirmed maker attributions |
-| Geometric comparison lab | **110** original catalogue reconstructions in the companion website laboratory |
 | Current expansion | Next batch under research; **1 of 10** new geometric candidates validated at snapshot |
 | Orientation research | **In progress** — document north reference, directional axis, source and uncertainty; do not invent missing measurements |
 
@@ -153,7 +122,7 @@ The counts above correspond to different project units. They must not be added t
 - Build source-backed new geometric recipes, with independent review and tested exports.
 - Preserve documented human formations, uncertain cases and contradictions as separately searchable controls.
 - Compare patterns across time and space, study geometry and symbolism, and investigate alternative hypotheses through documented experiments and primary literature.
-- Expand the bilingual, accessible atlas and create trustworthy correction and contribution workflows.
+- Expand the bilingual, accessible application and create trustworthy correction and contribution workflows.
 - Publish reviewed snapshots, documentation and usable examples while respecting attribution, privacy and rights.
 
 ## Explore more
@@ -177,6 +146,6 @@ Corrections, documented human cases and conflicting evidence are welcome. Acknow
 
 ## Authors, attribution and rights
 
-Independent project by **DMTeam / Mystex**. The software and research are evolving. This repository contains actual application and website screenshots, public research documentation; it does not grant ownership of third-party photos, publications, databases or symbols. Each linked source retains its rights. The complete application release is subject to review of its embedded material. No broad software or content licence is implied.
+Independent project by **DMTeam / Mystex**. The software and research are evolving. This repository contains actual application screenshots, public research documentation; it does not grant ownership of third-party photos, publications, databases or symbols. Each linked source retains its rights. The complete application release is subject to review of its embedded material. No broad software or content licence is implied.
 
 <sub>Relevant research topics: crop circles · agroglyphs · crop formations · sacred geometry · geometric patterns · historical field reports · archival research · aerial photography · vector reconstruction · pattern recognition · cymatics · symmetry · UFO/UAP studies · citizen science · crop circle atlas · geospatial evidence.</sub>
