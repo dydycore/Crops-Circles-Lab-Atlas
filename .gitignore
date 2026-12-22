@@ -1,7 +1,22 @@
-# Public documentation repository: deny by default.
+# Public repository: deny by default. All private research material stays local.
 *
 !/.gitignore
 !/README.md
+!/README.fr.md
 !/CONTRIBUTING.md
 !/Documentation-publique/
 !/Documentation-publique/*.md
+!/Public-assets/
+!/Public-assets/hero.svg
+!/Public-assets/research-workflow.svg
+!/Public-assets/geometry-lab-preview.png
+!/Public-assets/app-home.png
+!/Public-assets/app-map.png
+!/Public-assets/app-catalogue.png
+!/Public-assets/app-editor.png
+!/Public-assets/app-laboratory.png
+!/Public-assets/app-animation.png
+!/Public-assets/app-3d.png
+!/Public-assets/app-studio.png
+!/Examples/
+!/Examples/geometry-lab.html
