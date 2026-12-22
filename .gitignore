@@ -1,0 +1,7 @@
+# Public documentation repository: deny by default.
+*
+!/.gitignore
+!/README.md
+!/CONTRIBUTING.md
+!/Documentation-publique/
+!/Documentation-publique/*.md
