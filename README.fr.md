@@ -5,7 +5,9 @@
 [![ZIP complet](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Application%20compl%C3%A8te-2c876a?style=for-the-badge)](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip)
 [![Windows](https://img.shields.io/badge/Windows-Lanceur%20CMD-0078D4?style=flat-square)](START-CROPS-CIRCLE.cmd) [![Licence](https://img.shields.io/badge/Licence-Recherche%20personnelle-orange?style=flat-square)](APPLICATION-LICENSE.md)
 
-**Explorer les motifs, retracer les preuves, comparer la géométrie.** Un projet indépendant de recherche mondiale sur les crop circles et les agroglyphes, créé par DMTeam / Mystex.
+[**Voir la démonstration de la vraie application (MP4)**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-Demo-2026-12-22.mp4) — interface réelle, sous-titres FR/EN.
+
+**Explorer les motifs, retracer les preuves, comparer la géométrie.** Un projet indépendant de recherche mondiale sur les crop circles et les agroglyphes.
 
 [**Démarrage / Installation**](#démarrage-et-installation) · [**Télécharger l’application complète**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip) · [**Lanceur Windows**](START-CROPS-CIRCLE.cmd) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
 
@@ -67,6 +69,19 @@ Réunir les observations mondiales, les photos de source, les relevés, les dime
 
 <img src="Public-assets/app-map.png" alt="Carte mondiale interactive et précision géographique des signalements" width="100%">
 
+## Exporter les motifs — de la recherche à la création
+
+| Format | Ce qu'il permet |
+| --- | --- |
+| **SVG vectoriel modifiable** | Comparaison mathématique, superposition et édition dans Illustrator et Inkscape |
+| **PDF vectoriel** | Plans imprimés, étude et agrandissement de qualité |
+| **PNG** | Image matricielle avec fond transparent possible et palettes noir et blanc |
+| **JPG** | Image matricielle opaque standard |
+| **Coloriage** | Contours vectoriels nets à imprimer |
+| **Animation et 3D** | Contrôles de séquences PNG et MOV alpha; options STL, OBJ et GLB de l'atelier 3D. Compatibilité selon navigateur et matériel. |
+
+Choisis des dimensions personnalisées, des formats carrés de 256 × 256 à 8192 × 8192, Full HD, 4K UHD et 9:16 vertical; fond noir, blanc ou transparent selon le format. Les tracés reconstruits ne sont pas des photos originales ni une preuve d'origine. Usage personnel non commercial selon la licence de l'application.
+
 ## Dans le Studio réel
 
 | Éditeur vectoriel | Laboratoire d’analyse |
@@ -110,7 +125,7 @@ Pour comparer des formes, conserve l'échelle de la source lorsqu'elle est connu
 
 ## Citer cette version et proposer une correction
 
-**Citation suggérée :** DMTeam / Mystex (2026). *Crop Circle Lab Atlas / CROPS-CIRCLE*, version v2026.12.22 (22 décembre 2026), application portable et catalogue documentaire. GitHub. [Version datée](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22).
+**Citation suggérée :** Crop Circle Lab Atlas (2026). *Crop Circle Lab Atlas / CROPS-CIRCLE*, version v2026.12.22 (22 décembre 2026), application portable et catalogue documentaire. GitHub. [Version datée](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22).
 
 Pour une affirmation précise, indique aussi l'identifiant du motif ou du signalement, l'auteur de la source originale, son titre, sa date, sa page ou son lien et la date de consultation. Cite séparément les photographes et auteurs des sources originales. La citation de l'atlas ne remplace pas ces crédits et ne confère aucune nouvelle licence. Aucun DOI ni évaluation indépendante par les pairs n'est revendiqué pour cette version. Le fichier [CITATION.cff](CITATION.cff) contient les métadonnées de citation lisibles par les outils.
 

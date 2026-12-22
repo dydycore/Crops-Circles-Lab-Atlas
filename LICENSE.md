@@ -1,6 +1,6 @@
 # CROPS-CIRCLE / Crop Circle Lab Atlas — Proprietary Rights Notice
 
-**Copyright © 2026 DMTeam / Mystex. All rights reserved in the original project material held by its respective rights holders.**
+**Copyright © 2026 Crop Circle Lab Atlas. All rights reserved in the original project material held by its respective rights holders.**
 
 Version 1.0 — 22 December 2026
 
@@ -38,7 +38,7 @@ Materials are provided as is, without guarantees about completeness, accuracy or
 
 # Avis de droits réservés — français
 
-**© 2026 DMTeam / Mystex. Tous droits réservés sur le matériel original du projet détenu par les titulaires de droits concernés.**
+**© 2026 Crop Circle Lab Atlas. Tous droits réservés sur le matériel original du projet détenu par les titulaires de droits concernés.**
 
 Ce dépôt public présente CROPS-CIRCLE et ses recherches. Il ne s'agit pas d'un projet logiciel libre. La documentation publique peut être lue et téléchargée pour une consultation et une recherche personnelles non commerciales. Le partage du lien officiel avec attribution est permis.
 

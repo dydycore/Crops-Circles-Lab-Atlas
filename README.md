@@ -7,6 +7,8 @@
 [![Full portable ZIP](https://img.shields.io/badge/Download-Full%20application-2c876a?style=for-the-badge)](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip)
 [![Windows](https://img.shields.io/badge/Windows-CMD%20launcher-0078D4?style=flat-square)](START-CROPS-CIRCLE.cmd) [![Licence](https://img.shields.io/badge/License-Personal%20research-orange?style=flat-square)](APPLICATION-LICENSE.md) [![Release](https://img.shields.io/badge/Release-v2026.12.22-545e77?style=flat-square)](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22)
 
+[**Watch the real application demonstration (MP4)**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-Demo-2026-12-22.mp4) — actual software, bilingual captions.
+
 **Explore the patterns. Trace the evidence. Compare the geometry.**
 
 An independent international crop circle research project, historical agroglyph archive, geometric reconstruction studio and evidence-based reference for the study of mysterious field formations.
@@ -73,7 +75,7 @@ Open the HTML from that new folder. (The Windows CMD launcher is not needed.)
 
 What if thousands of formations could be studied together rather than as isolated photographs? What patterns repeat across countries, years and designs? Which similarities remain after adjusting scale, rotation and reflection? Which reports have been independently corroborated, and which are still missing basic evidence?
 
-**Crop Circle Lab Atlas** is a long-term project by **DMTeam / Mystex** to turn fragmented crop circle archives into a rigorous, visual, searchable and reproducible research environment. The objective is to connect field reports, historical photographs, geometry, dates, locations, measurements and source material without forcing any specific explanation.
+**Crop Circle Lab Atlas** is an independent long-term research project to turn fragmented crop circle archives into a rigorous, visual, searchable and reproducible research environment. The objective is to connect field reports, historical photographs, geometry, dates, locations, measurements and source material without forcing any specific explanation.
 
 It is built for crop circle enthusiasts, geometry researchers, citizen scientists, historians, artists, VJs, mathematicians, UFO/UAP researchers and curious explorers who want to examine the evidence themselves. Documented human creations, unidentified attributions, natural phenomena and unverified claims are kept distinct. **An unexplained case is not evidence of a non-human cause.**
 
@@ -98,6 +100,19 @@ The desktop research studio is a portable browser application. Its searchable co
 | **Animation & 3D workshop** | Creative exploration of geometric forms; supplementary visual experimentation rather than evidence of a field event. |
 | **Exports** | SVG, PDF, PNG, JPG and colouring formats; custom dimensions, black/white palettes and transparent backgrounds. |
 | **Reference documents** | A 998-page documentary catalogue and a 771-page geometric visual-plate collection in the current local edition. |
+
+## Export the patterns — from research to creative work
+
+| Output format | Ideal for |
+| --- | --- |
+| **SVG** — editable vector paths | Mathematical comparison, vector editing, geometry overlays, Illustrator and Inkscape workflows |
+| **PDF** — vector document | Research notes, printed plans and high-quality scaling |
+| **PNG** | Raster images with optional transparent background or black/white palettes |
+| **JPG** | Standard opaque raster image |
+| **Colouring** | Clean vector outlines for printable studies |
+| **Animation and 3D tools** | PNG sequence and alpha MOV controls; STL, OBJ and GLB options in the 3D workspace. Browser and hardware support may vary. |
+
+Choose custom dimensions, square presets from 256 × 256 to 8192 × 8192, Full HD, 4K UHD and vertical 9:16; black-on-white, white-on-black and transparent backgrounds where supported. Exported reconstructions are not original photographs or proof of origin. Personal non-commercial use under the application licence.
 
 ### Inside the actual studio: from field geometry to creative visual research
 
@@ -169,7 +184,7 @@ For comparisons, preserve the source scale where known and distinguish true, gri
 
 ## Cite this release and report corrections
 
-**Suggested citation:** DMTeam / Mystex (2026). *Crop Circle Lab Atlas / CROPS-CIRCLE*, version v2026.12.22 (22 December 2026), portable application and documentary catalogue. GitHub. [Versioned release](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22).
+**Suggested citation:** Crop Circle Lab Atlas (2026). *Crop Circle Lab Atlas / CROPS-CIRCLE*, version v2026.12.22 (22 December 2026), portable application and documentary catalogue. GitHub. [Versioned release](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22).
 
 For a specific claim, add the motif or observation ID, the original source author, title, date and page or link, and your access date. Cite original photographers and researchers separately. The atlas citation does not replace source attribution or grant a new licence. No DOI or independent peer-review claim is made for this release. See [CITATION.cff](CITATION.cff) for machine-readable project citation metadata.
 
@@ -224,6 +239,6 @@ Corrections, documented human cases and conflicting evidence are welcome. Acknow
 
 ## Authors, attribution and rights
 
-Independent project by **DMTeam / Mystex**. The software and research are evolving. This repository contains actual application screenshots, public research documentation; it does not grant ownership of third-party photos, publications, databases or symbols. Each linked source retains its rights. See [APPLICATION-LICENSE.md](APPLICATION-LICENSE.md) and [LICENSE.md](LICENSE.md) for limited permissions and reserved rights.
+Independent research project **Crop Circle Lab Atlas**. The software and research are evolving. This repository contains actual application screenshots, public research documentation; it does not grant ownership of third-party photos, publications, databases or symbols. Each linked source retains its rights. See [APPLICATION-LICENSE.md](APPLICATION-LICENSE.md) and [LICENSE.md](LICENSE.md) for limited permissions and reserved rights.
 
 <sub>Relevant research topics: crop circles · agroglyphs · crop formations · sacred geometry · geometric patterns · historical field reports · archival research · aerial photography · vector reconstruction · pattern recognition · cymatics · symmetry · UFO/UAP studies · citizen science · crop circle atlas · geospatial evidence.</sub>

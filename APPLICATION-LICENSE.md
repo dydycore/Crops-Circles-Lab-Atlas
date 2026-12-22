@@ -1,6 +1,6 @@
 # CROPS-CIRCLE — Application licence / Licence de l'application
 
-Copyright © 2026 DMTeam / Mystex. All rights reserved in original materials owned by the respective rights holders.
+Copyright © 2026 Crop Circle Lab Atlas. All rights reserved in original materials owned by the respective rights holders.
 
 **Personal, non-commercial use only.** You may download and run this official portable release, keep a personal backup, and use its functions for private study and personal research. Share the official download link rather than redistributing the package.
 

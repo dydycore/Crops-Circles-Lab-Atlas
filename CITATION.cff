@@ -3,7 +3,7 @@ message: "If you use this release in your research, please cite the project and 
 title: "Crop Circle Lab Atlas / CROPS-CIRCLE"
 type: software
 authors:
-  - name: "DMTeam / Mystex"
+  - name: "Crop Circle Lab Atlas"
 version: "v2026.12.22"
 date-released: 2026-12-22
 url: "https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22"
