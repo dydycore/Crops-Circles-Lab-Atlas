@@ -91,6 +91,33 @@ Ces outils permettent l'exploration créative; ils ne constituent pas des observ
 5. Conserver les origines humaines documentées, les cas inconnus, les phénomènes naturels, les contradictions et les exclusions comme des catégories distinctes.
 6. Valider et vérifier les exports, l'intégrité du catalogue et les changements de données avant intégration.
 
+## Qualité des preuves, portée et reproductibilité
+
+Cet atlas constitue un **inventaire indépendant en évolution**, et non un recensement mondial évalué par les pairs, une autorité d'attribution ou une enquête concluante sur chaque formation. La version publique est un instantané : les nouvelles pistes, les dossiers examinés en privé et les corrections en attente n'en font pas automatiquement partie.
+
+| Preuve ou type de fiche | Ce que cela permet d'établir | Ce que cela ne démontre pas |
+| --- | --- | --- |
+| Photo contemporaine ou relevé de terrain mesuré | Géométrie visible, si la provenance et l'intégralité sont suffisantes | Auteur, intention ou cause sans preuve distincte |
+| Rapport de terrain ou entretien | Observations, mesures et contexte rapportés | Corroboration indépendante lorsque d'autres sites répètent la même source |
+| Index d'archive ou rapport secondaire | Piste, variante de nom, date ou chaîne documentaire | Événement physique distinct à lui seul |
+| Reconstruction vectorielle normalisée | Comparaison de la forme, de la topologie et des proportions | Dimensions exactes, nord absolu ou détails non visibles |
+| Attribution humaine confirmée ou rapportée | Classification documentée séparément avec ses preuves | Explication de toutes les autres formations |
+| Explication naturelle ou agricole | Hypothèse propre au cas ou contrôle comparatif | Cause de formations sans lien établi |
+
+Une recette peut correspondre à plusieurs signalements. Plusieurs photographies peuvent documenter une seule occurrence. Un nom récurrent peut désigner des champs ou des années distincts. Les comptes ne s'additionnent pas; ni la densité géographique ni une ressemblance visuelle ne prouvent une cause. Les biais de signalement, les lacunes d'archives, les doublons, la perspective et les chaînes documentaires incomplètes influencent les résultats.
+
+Pour comparer des formes, conserve l'échelle de la source lorsqu'elle est connue et distingue le nord vrai, magnétique et de grille. Sans référence documentée au nord, l'orientation reste inconnue. Associe le dessin à sa source originale et indique tout détail inféré ou incomplet. La [méthodologie](Documentation-publique/METHODOLOGIE.md) et le [modèle de données](Documentation-publique/MODELE-DONNEES.md) décrivent les contrôles visés; toutes les fiches historiques n'ont pas nécessairement passé chaque contrôle.
+
+## Citer cette version et proposer une correction
+
+**Citation suggérée :** DMTeam / Mystex (2026). *Crop Circle Lab Atlas / CROPS-CIRCLE*, version v2026.12.22 (22 décembre 2026), application portable et catalogue documentaire. GitHub. [Version datée](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22).
+
+Pour une affirmation précise, indique aussi l'identifiant du motif ou du signalement, l'auteur de la source originale, son titre, sa date, sa page ou son lien et la date de consultation. Cite séparément les photographes et auteurs des sources originales. La citation de l'atlas ne remplace pas ces crédits et ne confère aucune nouvelle licence. Aucun DOI ni évaluation indépendante par les pairs n'est revendiqué pour cette version. Le fichier [CITATION.cff](CITATION.cff) contient les métadonnées de citation lisibles par les outils.
+
+Pour reproduire une comparaison, utilise la version datée plutôt qu'une branche évolutive et note l'identifiant, les réglages et les transformations utilisés dans la reconstruction exportée.
+
+**Processus de correction :** [Ouvre une issue](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new) avec la valeur actuelle, la correction proposée, le lien de preuve, l'identifiant et la version. Indique les incertitudes. Ne publie pas de renseignements privés, d'images protégées sans permission ni d'accusations non étayées. La proposition est vérifiée contre la source, les occurrences et les géométries reliées avant intégration à un futur instantané révisé. Les citations des versions précédentes restent disponibles pour comparaison; une modification en préparation n'est pas une modification publiée.
+
 ## Avancement et objectifs
 
 - Banque : **4 330 géométries** et **6 360 signalements indexés**.

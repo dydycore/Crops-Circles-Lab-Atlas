@@ -150,6 +150,33 @@ A consistent catalogue links the pattern to its observation history, identifiers
 - **Formation hypotheses:** documented circle-making and land art, weather and natural processes, physical hypotheses, social/cultural explanations and UFO/UAP-related proposals. Gather original references and test competing claims without privileging any theory.
 - **Source criticism:** attribution, original photography, contradictory dates, incomplete plans, human-made examples, excluded records and catalogue overlap.
 
+## Evidence, scope and reproducibility
+
+This is an **independent working atlas**, not a peer-reviewed global census, an attribution authority or a conclusive investigation of every formation. The public release is a snapshot; new leads, privately reviewed material and outstanding corrections are not automatically part of that release.
+
+| Evidence or record type | What it supports | What it does not establish |
+| --- | --- | --- |
+| Contemporary photograph or measured field plan | Visible geometry, where provenance and completeness are adequate | Maker, purpose or cause without separate evidence |
+| Field report or interview | Reported observations, measurements and context | Independent corroboration merely because other sites repeat it |
+| Archive index or secondary report | A lead, alternate spelling, date or source chain | A distinct physical event by itself |
+| Normalized vector reconstruction | Comparison of shape, topology and proportional relationships | Exact survey dimensions, absolute north or unseen detail |
+| Confirmed or reported human attribution | A separately documented classification with its evidence | The explanation of all other designs |
+| Natural or agricultural explanation | A case-specific alternative or comparison control | A cause for unrelated formations |
+
+A single geometric recipe may have multiple indexed observations; multiple photographs may record the same occurrence. Repeated names may refer to different fields or years. Counts are not additive, and neither geographic density nor an apparent recurring pattern establishes causation. Reporting bias, missing archives, duplication, perspective distortion and incomplete source chains can affect the results.
+
+For comparisons, preserve the source scale where known and distinguish true, grid and magnetic north. An axis without a documented north reference stays unknown. Keep the original source reference alongside the reconstructed geometry, and identify any inferred or incomplete feature. The [methodology](Documentation-publique/METHODOLOGIE.md) and [data model](Documentation-publique/MODELE-DONNEES.md) describe the intended checks; not every legacy entry has passed every check.
+
+## Cite this release and report corrections
+
+**Suggested citation:** DMTeam / Mystex (2026). *Crop Circle Lab Atlas / CROPS-CIRCLE*, version v2026.12.22 (22 December 2026), portable application and documentary catalogue. GitHub. [Versioned release](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22).
+
+For a specific claim, add the motif or observation ID, the original source author, title, date and page or link, and your access date. Cite original photographers and researchers separately. The atlas citation does not replace source attribution or grant a new licence. No DOI or independent peer-review claim is made for this release. See [CITATION.cff](CITATION.cff) for machine-readable project citation metadata.
+
+Use the versioned release rather than a changing branch when comparing results. Note the version, record ID and the settings or transformations used in any exported reconstruction.
+
+**Correction workflow:** [Open an issue](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new) with the current value, proposed correction, evidence link, relevant record ID and release version. Describe uncertainty explicitly. Please do not publish private information, copyrighted imagery without permission, or unsupported allegations. A proposed correction is not automatically accepted: it is checked against the source, existing occurrences and related geometry before inclusion in a reviewed future snapshot. Previous release citations remain available for comparison; do not treat a work-in-progress as a published change.
+
 ## Progress and objectives
 
 | Research programme | Status on 22 Dec 2026 |
