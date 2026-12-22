@@ -7,8 +7,6 @@
 [![Full portable ZIP](https://img.shields.io/badge/Download-Full%20application-2c876a?style=for-the-badge)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip)
 [![Windows](https://img.shields.io/badge/Windows-CMD%20launcher-0078D4?style=flat-square)](START-CROPS-CIRCLE.cmd) [![Licence](https://img.shields.io/badge/License-Personal%20research-orange?style=flat-square)](APPLICATION-LICENSE.md) [![Release](https://img.shields.io/badge/Release-v2026.12.22-545e77?style=flat-square)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.22)
 
-[**Watch the real application demonstration (MP4)**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-Demo-2026-12-22.mp4) — actual software, bilingual captions.
-
 **Explore the patterns. Trace the evidence. Compare the geometry.**
 
 An independent international crop circle research project, historical agroglyph archive, geometric reconstruction studio and evidence-based reference for the study of mysterious field formations.
@@ -16,6 +14,12 @@ An independent international crop circle research project, historical agroglyph 
 [**Start / Installation**](#install-and-start) · [**Download full application**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip) · [**Windows launcher**](START-CROPS-CIRCLE.cmd) · [**Public sources**](Documentation-publique/SOURCES.md) · [**License**](LICENSE.md) · [**Download project documentation**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [**Français**](README.fr.md) · [Report a correction](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
 
 </div>
+
+## Official trailer — see the actual application in action
+
+https://github.com/user-attachments/assets/9716536e-20b9-4545-a278-f6fbcc94cb54
+
+[Download the narrated trailer (MP4)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crops-Circles-Lab-Atlas-Trailer.mp4) · 2 min 26 s · 1080p · original music · ElevenLabs narration · English voice with bilingual chapter captions.
 
 | **4,330** | **6,360** | **57** | **444** |
 | :---: | :---: | :---: | :---: |

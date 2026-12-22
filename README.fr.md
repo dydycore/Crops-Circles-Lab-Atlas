@@ -5,11 +5,15 @@
 [![ZIP complet](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Application%20compl%C3%A8te-2c876a?style=for-the-badge)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip)
 [![Windows](https://img.shields.io/badge/Windows-Lanceur%20CMD-0078D4?style=flat-square)](START-CROPS-CIRCLE.cmd) [![Licence](https://img.shields.io/badge/Licence-Recherche%20personnelle-orange?style=flat-square)](APPLICATION-LICENSE.md)
 
-[**Voir la démonstration de la vraie application (MP4)**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-Demo-2026-12-22.mp4) — interface réelle, sous-titres FR/EN.
-
 **Explorer les motifs, retracer les preuves, comparer la géométrie.** Un projet indépendant de recherche mondiale sur les crop circles et les agroglyphes.
 
 [**Démarrage / Installation**](#démarrage-et-installation) · [**Télécharger l’application complète**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip) · [**Lanceur Windows**](START-CROPS-CIRCLE.cmd) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
+
+## Bande-annonce officielle — fonctionnement réel de l’application
+
+https://github.com/user-attachments/assets/9716536e-20b9-4545-a278-f6fbcc94cb54
+
+[Télécharger la bande-annonce (MP4)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crops-Circles-Lab-Atlas-Trailer.mp4) · 2 min 26 s · 1080p · musique originale · voix ElevenLabs · narration anglaise, chapitres bilingues.
 
 | **4 330** motifs | **6 360** signalements | **57** libellés de pays | **444** références de recherche |
 | --- | --- | --- | --- |
