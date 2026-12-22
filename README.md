@@ -4,6 +4,9 @@
 
 # Crop Circle Lab Atlas
 
+[![Full portable ZIP](https://img.shields.io/badge/Download-Full%20application-2c876a?style=for-the-badge)](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip)
+[![Windows](https://img.shields.io/badge/Windows-CMD%20launcher-0078D4?style=flat-square)](START-CROPS-CIRCLE.cmd) [![Licence](https://img.shields.io/badge/License-Personal%20research-orange?style=flat-square)](APPLICATION-LICENSE.md) [![Release](https://img.shields.io/badge/Release-v2026.12.22-545e77?style=flat-square)](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22)
+
 **Explore the patterns. Trace the evidence. Compare the geometry.**
 
 An independent international crop circle research project, historical agroglyph archive, geometric reconstruction studio and evidence-based reference for the study of mysterious field formations.
@@ -20,6 +23,8 @@ An independent international crop circle research project, historical agroglyph 
 
 ---
 
+**Contents:** [Quick start](#install-and-start) · [Application and screenshots](#discover-the-crops-circle-application) · [Research methodology](#research-methodology) · [Progress and objectives](#progress-and-objectives) · [Sources and documentation](#explore-more) · [Contribute](#contribute-to-a-better-atlas)
+
 ## Install and start
 
 ### Quick start — Windows
@@ -29,28 +34,28 @@ An independent international crop circle research project, historical agroglyph 
 1. [**Download the full application ZIP**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip).
 2. Right-click the ZIP → **Extract All…** and open the extracted folder.
 3. Double-click **START-CROPS-CIRCLE.cmd**. The real application opens in your default browser.
-4. To use Chrome or Edge specifically, open \`CROPS-CIRCLE/CROPS-CIRCLE.html\` with that browser.
+4. To use Chrome or Edge specifically, open `CROPS-CIRCLE/CROPS-CIRCLE.html` with that browser.
 
 ### Install with PowerShell — copy and paste
 
 Open PowerShell and paste these commands (use a new destination folder if you already have an older installation):
 
-\`\`\`powershell
+```powershell
 $zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-2026-12-22.zip"
 $dest = Join-Path $HOME "Crop-Circle-Lab-Atlas"
 Invoke-WebRequest "https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip" -OutFile $zip
 Expand-Archive -LiteralPath $zip -DestinationPath $dest
 & (Join-Path $dest "START-CROPS-CIRCLE.cmd")
-\`\`\`
+```
 
 ### macOS / Linux
 
-Download and extract the same ZIP, then open \`CROPS-CIRCLE/CROPS-CIRCLE.html\` in Chrome, Chromium or Edge. On Linux/macOS, you can also use the terminal:
+Download and extract the same ZIP, then open `CROPS-CIRCLE/CROPS-CIRCLE.html` in Chrome, Chromium or Edge. On Linux/macOS, you can also use the terminal:
 
-\`\`\`bash
-curl -fL -o Crop-Circle-Lab-Atlas.zip " https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip "
+```bash
+curl -fL -o Crop-Circle-Lab-Atlas.zip "https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip"
 unzip Crop-Circle-Lab-Atlas.zip -d Crop-Circle-Lab-Atlas
-\`\`\`
+```
 
 Open the HTML from that new folder. (The Windows CMD launcher is not needed.)
 
