@@ -1,4 +1,4 @@
-<img src="Public-assets/app-home.png" alt="Vraie application CROPS-CIRCLE, galerie et export des motifs" width="100%">
+<img src="Public-assets/app-banner.png" alt="Bannière CROPS-CIRCLE à partir du logo original et de la vraie interface de l’application" width="100%">
 
 # Crop Circle Lab Atlas
 
@@ -16,6 +16,8 @@
 Réunir les observations mondiales, les photos de source, les relevés, les dimensions, les années, les lieux, les attributions et les géométries dans un environnement visuel et reproductible. Nous voulons permettre aux passionnés de crop circles, de science, de mathématiques, de géométrie sacrée, d'histoire, d'art ou de phénomènes aérospatiaux non identifiés d'examiner eux-mêmes les données. Aucun scénario d'origine n'est privilégié; une origine inconnue n'est pas une preuve non humaine.
 
 ## L'application CROPS-CIRCLE
+
+<img src="Public-assets/app-home.png" alt="Actual CROPS-CIRCLE application interface" width="100%">
 
 - **Galerie et recherche :** 4 330 géométries, filtres par famille, lieu, date, source, crédit et références.
 - **Catalogue documentaire :** fiches, signalements, dimensions, sources, planches et motifs reliés.

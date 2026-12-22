@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Public-assets/app-home.png" alt="Actual CROPS-CIRCLE application interface showing 4,330 catalogued geometric designs and export controls" width="100%">
+<img src="Public-assets/app-banner.png" alt="CROPS-CIRCLE application banner in its own charcoal and mint palette, based on the original application logo and screenshot" width="100%">
 
 # Crop Circle Lab Atlas
 
@@ -29,6 +29,8 @@ What if thousands of formations could be studied together rather than as isolate
 It is built for crop circle enthusiasts, geometry researchers, citizen scientists, historians, artists, VJs, mathematicians, UFO/UAP researchers and curious explorers who want to examine the evidence themselves. Documented human creations, unidentified attributions, natural phenomena and unverified claims are kept distinct. **An unexplained case is not evidence of a non-human cause.**
 
 ## Discover the CROPS-CIRCLE application
+
+<img src="Public-assets/app-home.png" alt="Actual CROPS-CIRCLE application interface" width="100%">
 
 *Actual application screenshot. The individual drawings are reconstructed geometric recipes, not original aerial photographs.*
 
