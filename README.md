@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="Public-assets/hero.svg" alt="Crop Circle Lab Atlas — independent worldwide crop circle research and geometric atlas" width="100%">
+<img src="Public-assets/site-home.png" alt="Actual Crop Circle Atlas 360 website homepage with worldwide crop circle archive statistics" width="100%">
+
+<sub>Actual website screenshot. Aerial photograph: Kecko, Tägermoos, 27 July 2009, [source](https://commons.wikimedia.org/wiki/File:Swiss_Crop_Circle_2009_Aerial_(3766687033).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).</sub>
 
 # Crop Circle Lab Atlas
 
@@ -8,7 +10,7 @@
 
 An independent international crop circle research project, historical agroglyph archive, geometric reconstruction studio and evidence-based reference for the study of mysterious field formations.
 
-[**Download the public research kit**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [**Français**](README.fr.md) · [Report a correction](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
+[**Download project documentation**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [**Français**](README.fr.md) · [Report a correction](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
 
 </div>
 
@@ -34,7 +36,7 @@ It is built for crop circle enthusiasts, geometry researchers, citizen scientist
 
 *Actual application screenshot. The individual drawings are reconstructed geometric recipes, not original aerial photographs.*
 
-The desktop research studio is a portable browser application. Its searchable collection links geometric patterns to occurrence records, families, source references and export tools. It includes English and French controls and can run locally without signing in. The public kit currently includes the documentation and a small standalone interactive demonstration; the complete catalogue package is being reviewed for a public release.
+The desktop research studio is a portable browser application. Its searchable collection links geometric patterns to occurrence records, families, source references and export tools. It includes English and French controls and can run locally without signing in. This repository documents the existing application and website. The complete catalogue package is being reviewed for a public release; the documentation download does not contain the application.
 
 ### What the application contains
 
@@ -83,35 +85,33 @@ The mapped distribution is not a map of proven origins. Reports with precise coo
 
 A consistent catalogue links the pattern to its observation history, identifiers and sources. A date in a catalogue may be the discovery date, survey date or publication date; contradictions remain annotated rather than silently reconciled.
 
-## Try the Geometry Lab
+## The actual Crop Circle Atlas 360 website
 
-<img src="Public-assets/geometry-lab-preview.png" alt="Interactive sample Geometry Lab comparing a gold reference pattern and cyan candidate with rotation, opacity, scale and mirror controls" width="100%">
+The companion website is a separate, bilingual research interface built from the project catalogue. These are **actual screenshots of the existing site**, not an imagined interface or a synthetic demonstration. It is currently a private development site.
 
-This is a **working, standalone public demonstration** with intentionally synthetic geometric patterns. It illustrates the comparison method without presenting a synthetic design as a documented crop circle.
+### Geometry Lab — actual catalogue reconstructions
 
-### Quick start
+<img src="Public-assets/site-lab.png" alt="Actual Crop Circle Atlas 360 Geometry Lab using catalogue motifs and comparison controls" width="100%">
 
-1. [Download the public research kit (ZIP)](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip).
-2. Unzip it on your computer.
-3. Open [Examples/geometry-lab.html](Examples/geometry-lab.html) from the extracted folder using a modern browser.
-4. Change the candidate, rotation, opacity, scale and reflection. Reset to start another comparison.
+The web laboratory compares **110 existing catalogue reconstructions** by rotation, reflection and overlay. The normalized geometry is for visual comparison, not a measured field survey or a geographic bearing.
 
-There is no account, installation, external dependency or network connection required for the demonstration. Check [Application releases](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) for full downloadable application versions when available. The ZIP above is the documentation kit and demo, not the full catalogue until that release is published.
+### Full archive and research library
 
-## A look at source photographs
+<img src="Public-assets/site-archive.png" alt="Actual searchable website archive with 6,360 indexed occurrences, source links and correction controls" width="100%">
 
-| Tägermoos / Hörhausen — Switzerland, 27 July 2009 | Diessenhofen — Switzerland, 15 July 2008 |
-| --- | --- |
-| [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Swiss_Crop_Circle_2009_Aerial_%283766687033%29.jpg/960px-Swiss_Crop_Circle_2009_Aerial_%283766687033%29.jpg" alt="Aerial photograph of Tägermoos crop circle dated 27 July 2009" width="440">](https://commons.wikimedia.org/wiki/File:Swiss_Crop_Circle_2009_Aerial_(3766687033).jpg) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Aerial_View_of_the_Crop_Circle_in_Diessenhofen_15.07.2008_16-44-08.JPG/960px-Aerial_View_of_the_Crop_Circle_in_Diessenhofen_15.07.2008_16-44-08.JPG" alt="Oblique aerial photograph of the Diessenhofen crop circle, 15 July 2008" width="440">](https://commons.wikimedia.org/wiki/File:Aerial_View_of_the_Crop_Circle_in_Diessenhofen_15.07.2008_16-44-08.JPG) |
-| **Kecko**, [original Flickr source](https://www.flickr.com/photos/kecko/3766687033/) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Photographer notes that visitor paths were added after discovery. | **Hansueli Krapf**, [original Wikimedia source](https://commons.wikimedia.org/wiki/File:Aerial_View_of_the_Crop_Circle_in_Diessenhofen_15.07.2008_16-44-08.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The source documents camera position, not necessarily the formation centre. |
+Look up reports by place, date, country, recorded geometry and attribution status. Open individual records and their source references.
 
-*Photographs are displayed from their attributed public sources, not stored in this repository. No cropping or visual alteration. Neither image establishes the origin or maker of the formation.*
+<img src="Public-assets/site-research.png" alt="Actual website research library with 444 references and contrasting evidence" width="100%">
+
+The research library brings together 444 references on field observations, documented human creations, geometry, archives, scientific work and competing hypotheses. This is an index for investigation, not a verdict.
+
+[Download the project documentation (ZIP)](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases)
+
+The application itself is not yet in the public release. Screenshots are from the application and website already developed.
 
 ---
 
 ## Research methodology
-
-<img src="Public-assets/research-workflow.svg" alt="Research pipeline: discover original sources, verify provenance, reconstruct geometry, compare duplicates and document reviewed records" width="100%">
 
 1. **Collect and preserve provenance.** Prioritize original aerial images, measured field surveys, historical records, contemporary reports and first-hand testimony. Record photographer, publication, date, source URL and archive page where known.
 2. **Resolve identity.** Check aliases, dates, geographic context, duplicate reports and document chains. A second photo of the same formation is not a second occurrence.
@@ -139,7 +139,7 @@ There is no account, installation, external dependency or network connection req
 | Global coverage | **57** country labels; incomplete and uneven |
 | Documentation review | **1,195** agent research notes and **1,878** documentary leads tracked in the internal research logs |
 | Human-attribution and exclusion register | **241** notices; not all confirmed maker attributions |
-| Geometric comparison lab | **110** original sample geometries in the companion atlas; separate public synthetic demo in this repository |
+| Geometric comparison lab | **110** original catalogue reconstructions in the companion website laboratory |
 | Current expansion | Next batch under research; **1 of 10** new geometric candidates validated at snapshot |
 | Orientation research | **In progress** — document north reference, directional axis, source and uncertainty; do not invent missing measurements |
 
@@ -177,6 +177,6 @@ Corrections, documented human cases and conflicting evidence are welcome. Acknow
 
 ## Authors, attribution and rights
 
-Independent project by **DMTeam / Mystex**. The software and research are evolving. This repository contains original presentation graphics, application screenshots, research documentation and a synthetic demonstration; it does not grant ownership of third-party photos, publications, databases or symbols. Each linked source retains its rights. The complete application release is subject to review of its embedded material. No broad software or content licence is implied.
+Independent project by **DMTeam / Mystex**. The software and research are evolving. This repository contains actual application and website screenshots, public research documentation; it does not grant ownership of third-party photos, publications, databases or symbols. Each linked source retains its rights. The complete application release is subject to review of its embedded material. No broad software or content licence is implied.
 
 <sub>Relevant research topics: crop circles · agroglyphs · crop formations · sacred geometry · geometric patterns · historical field reports · archival research · aerial photography · vector reconstruction · pattern recognition · cymatics · symmetry · UFO/UAP studies · citizen science · crop circle atlas · geospatial evidence.</sub>

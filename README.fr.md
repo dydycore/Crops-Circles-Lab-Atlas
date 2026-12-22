@@ -1,10 +1,12 @@
-<img src="Public-assets/hero.svg" alt="Crop Circle Lab Atlas, atlas indépendant et laboratoire de géométrie" width="100%">
+<img src="Public-assets/site-home.png" alt="Vraie page d’accueil du site Crop Circle Atlas 360" width="100%">
+
+<sub>Capture réelle du site. Photo aérienne : Kecko, Tägermoos, 27 juillet 2009, [source](https://commons.wikimedia.org/wiki/File:Swiss_Crop_Circle_2009_Aerial_(3766687033).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).</sub>
 
 # Crop Circle Lab Atlas
 
 **Explorer les motifs, retracer les preuves, comparer la géométrie.** Un projet indépendant de recherche mondiale sur les crop circles et les agroglyphes, créé par DMTeam / Mystex.
 
-[**Télécharger le kit public**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
+[**Télécharger la documentation du projet**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
 
 | **4 330** motifs | **6 360** signalements | **57** libellés de pays | **444** références de recherche |
 | --- | --- | --- | --- |
@@ -43,15 +45,21 @@ Réunir les observations mondiales, les photos de source, les relevés, les dime
 Ces outils permettent l'exploration créative; ils ne constituent pas des observations de terrain. Les variantes restent réversibles.
 
 
-## Essayer le laboratoire public
+## Le vrai site Crop Circle Atlas 360
 
-<img src="Public-assets/geometry-lab-preview.png" alt="Démonstration publique de la superposition de deux géométries" width="100%">
+<img src="Public-assets/site-lab.png" alt="Vrai laboratoire du site comparant des motifs du catalogue" width="100%">
 
-Télécharge le kit ZIP, décompresse-le puis ouvre [Examples/geometry-lab.html](Examples/geometry-lab.html) dans ton navigateur. La démo permet de modifier rotation, échelle, opacité et réflexion de deux formes synthétiques. Elle n'utilise pas des signalements réels. Le kit actuel contient la documentation et cette démonstration; la version complète de l'application est en vérification avant publication.
+Le laboratoire compare **110 reconstructions du catalogue**, par rotation, réflexion et superposition. Cette capture montre le site réellement développé, et non une maquette.
+
+<img src="Public-assets/site-archive.png" alt="Vrai index du site avec 6 360 signalements" width="100%">
+
+L'archive contient les signalements indexés, les filtres, les fiches, les sources et les options de correction.
+
+<img src="Public-assets/site-research.png" alt="Vraie bibliothèque de recherche du site avec 444 références" width="100%">
+
+La bibliothèque permet d'examiner des sources de nature différente et des hypothèses concurrentes. Le site de développement reste privé pour le moment. La documentation est téléchargeable; l'application complète est en attente de publication.
 
 ## Méthode de recherche
-
-<img src="Public-assets/research-workflow.svg" alt="Protocole de recherche, de la découverte à la validation" width="100%">
 
 1. Retrouver les sources originales et documenter la provenance.
 2. Vérifier l'identité : lieu, année, aliases, photos multiples, signalements et doublons.
@@ -65,7 +73,7 @@ Télécharge le kit ZIP, décompresse-le puis ouvre [Examples/geometry-lab.html]
 - Banque : **4 330 géométries** et **6 360 signalements indexés**.
 - Recherche : **1 195 notes d'agents**, **1 878 pistes documentaires**, **444 références sur les théories et travaux de recherche**.
 - Registre d'attribution : **241 notices**, incluant des attributions à vérifier, pas uniquement des fabrications humaines confirmées.
-- Laboratoire web associé : **110 échantillons géométriques originaux**; démonstration synthétique séparée dans ce dépôt.
+- Laboratoire web associé : **110 reconstructions géométriques du catalogue** dans le vrai laboratoire du site.
 - Nouveau lot : **1/10** géométries candidates validées au moment de la mise à jour.
 - Orientation : rechercher le nord vrai, magnétique ou de grille, l'axe, l'incertitude et la preuve.
 - Continuer les recherches internationales (archives locales, catalogues anciens, presse et documents d'origine), enrichir le contexte de chaque motif et établir les récurrences.

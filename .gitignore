@@ -7,9 +7,6 @@
 !/Documentation-publique/
 !/Documentation-publique/*.md
 !/Public-assets/
-!/Public-assets/hero.svg
-!/Public-assets/research-workflow.svg
-!/Public-assets/geometry-lab-preview.png
 !/Public-assets/app-home.png
 !/Public-assets/app-map.png
 !/Public-assets/app-catalogue.png
@@ -18,5 +15,7 @@
 !/Public-assets/app-animation.png
 !/Public-assets/app-3d.png
 !/Public-assets/app-studio.png
-!/Examples/
-!/Examples/geometry-lab.html
+!/Public-assets/site-home.png
+!/Public-assets/site-lab.png
+!/Public-assets/site-archive.png
+!/Public-assets/site-research.png
