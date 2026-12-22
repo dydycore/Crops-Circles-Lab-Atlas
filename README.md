@@ -1,11 +1,11 @@
-# Crop Circle Atlas 360 / CROPS-CIRCLE
+# Crop Circle Lab Atlas / CROPS-CIRCLE
 **An independent, evidence-first atlas of crop-circle geometry and documented field reports.**
 
 [Français](#français) · [English](#english) · [Methodology / Méthodologie](Documentation-publique/METHODOLOGIE.md) · [Data model / Modèle de données](Documentation-publique/MODELE-DONNEES.md) · [Roadmap / Feuille de route](Documentation-publique/FEUILLE-DE-ROUTE.md) · [Sources](Documentation-publique/SOURCES.md) · [Contribute](CONTRIBUTING.md)
 
 ## English
 
-Crop Circle Atlas 360 is an independent research and documentation project by DMTeam. It brings together historical reports, geometry, original source references and reproducible vector reconstructions so that patterns can be compared across years and places without assuming any particular explanation.
+Crop Circle Lab Atlas is an independent research and documentation project by DMTeam. It brings together historical reports, geometry, original source references and reproducible vector reconstructions so that patterns can be compared across years and places without assuming any particular explanation.
 
 **Working catalogue snapshot — 22 December 2026**
 
@@ -34,7 +34,7 @@ This is the **public documentation repository**. It describes the project and it
 
 ## Français
 
-**Crop Circle Atlas 360** est un projet indépendant de recherche et de documentation de DMTeam. Son ambition est de construire un atlas mondial des agroglyphes, de leurs motifs géométriques et de leurs signalements, à partir de sources identifiables et de reconstructions reproductibles.
+**Crop Circle Lab Atlas** est un projet indépendant de recherche et de documentation de DMTeam. Son ambition est de construire un atlas mondial des agroglyphes, de leurs motifs géométriques et de leurs signalements, à partir de sources identifiables et de reconstructions reproductibles.
 
 Au 22 décembre 2026 : **4 330 recettes géométriques, 6 360 signalements indexés, 57 libellés de pays, 444 références de recherche et 110 formes comparables dans le laboratoire**. Ces chiffres représentent l'état du catalogue de travail, pas le total mondial ni des événements indépendamment vérifiés.
 
