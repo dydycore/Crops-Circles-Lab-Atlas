@@ -17,7 +17,7 @@ An independent international crop circle research project, historical agroglyph 
 
 ## Official trailer — see the actual application in action
 
-https://github.com/user-attachments/assets/4093660a-d2fb-4e5d-b875-5f1a8dcf4e75
+https://github.com/user-attachments/assets/c25b0913-1db0-4132-a658-cd7e1a1aa4dd
 
 [Download the narrated trailer (MP4)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crops-Circles-Lab-Atlas-Trailer.mp4) · 2 min 26 s · 1080p · original music · ElevenLabs narration · English voice with bilingual chapter captions.
 

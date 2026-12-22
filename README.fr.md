@@ -11,7 +11,7 @@
 
 ## Bande-annonce officielle — fonctionnement réel de l’application
 
-https://github.com/user-attachments/assets/4093660a-d2fb-4e5d-b875-5f1a8dcf4e75
+https://github.com/user-attachments/assets/c25b0913-1db0-4132-a658-cd7e1a1aa4dd
 
 [Télécharger la bande-annonce (MP4)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crops-Circles-Lab-Atlas-Trailer.mp4) · 2 min 26 s · 1080p · musique originale · voix ElevenLabs · narration anglaise, chapitres bilingues.
 
