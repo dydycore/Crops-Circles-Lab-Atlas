@@ -64,4 +64,4 @@ These sources support comparative study only. A shape resembling historical symb
 
 No third-party imagery, papers or archives are assigned a new licence by this index. Link to original sources, identify authors and photographers when known, retain licence information, and distinguish observation from inference.
 
-Le répertoire public présente des sources choisies et des pistes d'étude. Le registre de recherche complet, les analyses internes, les notes d'agents et les recettes non publiées restent privés. Toute source additionnelle peut être proposée par [issue GitHub](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new) avec son lien, l'auteur, la date et son apport documentaire.
+Le répertoire public présente des sources choisies et des pistes d'étude. Le registre de recherche complet, les analyses internes, les notes d'agents et les recettes non publiées restent privés. Toute source additionnelle peut être proposée par [issue GitHub](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new) avec son lien, l'auteur, la date et son apport documentaire.

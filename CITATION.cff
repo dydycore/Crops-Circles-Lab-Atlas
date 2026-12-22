@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this release in your research, please cite the project and the relevant original sources."
-title: "Crop Circle Lab Atlas / CROPS-CIRCLE"
+title: "Crops Circles Lab Atlas / CROPS-CIRCLE"
 type: software
 authors:
-  - name: "Crop Circle Lab Atlas"
+  - name: "Crops Circles Lab Atlas"
 version: "v2026.12.22"
 date-released: 2026-12-22
-url: "https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22"
-repository-artifact: "https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22"
+url: "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.22"
+repository-artifact: "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.22"
 keywords:
   - crop circles
   - agroglyphs

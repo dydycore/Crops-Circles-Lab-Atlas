@@ -1,15 +1,15 @@
 <img src="Public-assets/app-banner.png" alt="Bannière CROPS-CIRCLE à partir du logo original et de la vraie interface de l’application" width="100%">
 
-# Crop Circle Lab Atlas
+# Crops Circles Lab Atlas
 
-[![ZIP complet](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Application%20compl%C3%A8te-2c876a?style=for-the-badge)](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip)
+[![ZIP complet](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Application%20compl%C3%A8te-2c876a?style=for-the-badge)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip)
 [![Windows](https://img.shields.io/badge/Windows-Lanceur%20CMD-0078D4?style=flat-square)](START-CROPS-CIRCLE.cmd) [![Licence](https://img.shields.io/badge/Licence-Recherche%20personnelle-orange?style=flat-square)](APPLICATION-LICENSE.md)
 
-[**Voir la démonstration de la vraie application (MP4)**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-Demo-2026-12-22.mp4) — interface réelle, sous-titres FR/EN.
+[**Voir la démonstration de la vraie application (MP4)**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-Demo-2026-12-22.mp4) — interface réelle, sous-titres FR/EN.
 
 **Explorer les motifs, retracer les preuves, comparer la géométrie.** Un projet indépendant de recherche mondiale sur les crop circles et les agroglyphes.
 
-[**Démarrage / Installation**](#démarrage-et-installation) · [**Télécharger l’application complète**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip) · [**Lanceur Windows**](START-CROPS-CIRCLE.cmd) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new)
+[**Démarrage / Installation**](#démarrage-et-installation) · [**Télécharger l’application complète**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip) · [**Lanceur Windows**](START-CROPS-CIRCLE.cmd) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
 
 | **4 330** motifs | **6 360** signalements | **57** libellés de pays | **444** références de recherche |
 | --- | --- | --- | --- |
@@ -22,7 +22,7 @@
 
 **Aucun logiciel à installer, aucune dépendance ni privilège administrateur requis.**
 
-1. [**Télécharger le ZIP complet de l'application**](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip).
+1. [**Télécharger le ZIP complet de l'application**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip).
 2. Clic droit sur le ZIP → **Extraire tout…**. Ouvre le dossier extrait.
 3. Double-clique sur **START-CROPS-CIRCLE.cmd** : la vraie application s'ouvre dans ton navigateur.
 4. Pour utiliser Chrome ou Edge, ouvre directement `CROPS-CIRCLE/CROPS-CIRCLE.html` avec ce navigateur.
@@ -34,7 +34,7 @@ Ouvre PowerShell et colle les commandes suivantes (choisis un nouveau dossier si
 ```powershell
 $zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-2026-12-22.zip"
 $dest = Join-Path $HOME "Crop-Circle-Lab-Atlas"
-Invoke-WebRequest "https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip" -OutFile $zip
+Invoke-WebRequest "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip" -OutFile $zip
 Expand-Archive -LiteralPath $zip -DestinationPath $dest
 & (Join-Path $dest "START-CROPS-CIRCLE.cmd")
 ```
@@ -49,7 +49,7 @@ Télécharge et décompresse le même ZIP, puis ouvre `CROPS-CIRCLE/CROPS-CIRCLE
 - Téléchargement d'environ 100 Mo; prévoir 250 Mo d'espace libre.
 - Garde le HTML et les deux PDF ensemble. Les dessins fonctionnent hors ligne, les liens web nécessitent Internet.
 - Sauvegarde tes variantes et notes avant de changer de navigateur ou d'ordinateur.
-- **Code → Download ZIP** sur GitHub télécharge seulement la documentation et les lanceurs. Le catalogue complet est dans la [version officielle](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22).
+- **Code → Download ZIP** sur GitHub télécharge seulement la documentation et les lanceurs. Le catalogue complet est dans la [version officielle](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.22).
 - Consulte la [licence de l'application](APPLICATION-LICENSE.md) et l'[avis de droits](LICENSE.md). Usage personnel non commercial.
 
 ## La vision
@@ -125,13 +125,13 @@ Pour comparer des formes, conserve l'échelle de la source lorsqu'elle est connu
 
 ## Citer cette version et proposer une correction
 
-**Citation suggérée :** Crop Circle Lab Atlas (2026). *Crop Circle Lab Atlas / CROPS-CIRCLE*, version v2026.12.22 (22 décembre 2026), application portable et catalogue documentaire. GitHub. [Version datée](https://github.com/dydycore/Crop-Circle-Lab-Atlas/releases/tag/v2026.12.22).
+**Citation suggérée :** Crops Circles Lab Atlas (2026). *Crops Circles Lab Atlas / CROPS-CIRCLE*, version v2026.12.22 (22 décembre 2026), application portable et catalogue documentaire. GitHub. [Version datée](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.22).
 
 Pour une affirmation précise, indique aussi l'identifiant du motif ou du signalement, l'auteur de la source originale, son titre, sa date, sa page ou son lien et la date de consultation. Cite séparément les photographes et auteurs des sources originales. La citation de l'atlas ne remplace pas ces crédits et ne confère aucune nouvelle licence. Aucun DOI ni évaluation indépendante par les pairs n'est revendiqué pour cette version. Le fichier [CITATION.cff](CITATION.cff) contient les métadonnées de citation lisibles par les outils.
 
 Pour reproduire une comparaison, utilise la version datée plutôt qu'une branche évolutive et note l'identifiant, les réglages et les transformations utilisés dans la reconstruction exportée.
 
-**Processus de correction :** [Ouvre une issue](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new) avec la valeur actuelle, la correction proposée, le lien de preuve, l'identifiant et la version. Indique les incertitudes. Ne publie pas de renseignements privés, d'images protégées sans permission ni d'accusations non étayées. La proposition est vérifiée contre la source, les occurrences et les géométries reliées avant intégration à un futur instantané révisé. Les citations des versions précédentes restent disponibles pour comparaison; une modification en préparation n'est pas une modification publiée.
+**Processus de correction :** [Ouvre une issue](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new) avec la valeur actuelle, la correction proposée, le lien de preuve, l'identifiant et la version. Indique les incertitudes. Ne publie pas de renseignements privés, d'images protégées sans permission ni d'accusations non étayées. La proposition est vérifiée contre la source, les occurrences et les géométries reliées avant intégration à un futur instantané révisé. Les citations des versions précédentes restent disponibles pour comparaison; une modification en préparation n'est pas une modification publiée.
 
 ## Avancement et objectifs
 
@@ -152,6 +152,6 @@ Pour reproduire une comparaison, utilise la version datée plutôt qu'une branch
 - [Sources et crédits](Documentation-publique/SOURCES.md)
 - [Comment contribuer](CONTRIBUTING.md)
 
-Signale une erreur ou une source en créant une [issue](https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues/new). Indique la date, le lieu, les références, les preuves et les incertitudes. Les corrections documentées et les fabrications humaines confirmées sont aussi importantes que les nouveaux motifs. Les images de source restent attribuées à leurs auteurs; les droits des tiers et la vie privée sont respectés. Voir [LICENSE.md](LICENSE.md).
+Signale une erreur ou une source en créant une [issue](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new). Indique la date, le lieu, les références, les preuves et les incertitudes. Les corrections documentées et les fabrications humaines confirmées sont aussi importantes que les nouveaux motifs. Les images de source restent attribuées à leurs auteurs; les droits des tiers et la vie privée sont respectés. Voir [LICENSE.md](LICENSE.md).
 
 **Ajoute une étoile au projet GitHub pour suivre son évolution.**

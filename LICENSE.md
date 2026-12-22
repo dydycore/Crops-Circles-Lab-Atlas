@@ -1,6 +1,6 @@
-# CROPS-CIRCLE / Crop Circle Lab Atlas — Proprietary Rights Notice
+# CROPS-CIRCLE / Crops Circles Lab Atlas — Proprietary Rights Notice
 
-**Copyright © 2026 Crop Circle Lab Atlas. All rights reserved in the original project material held by its respective rights holders.**
+**Copyright © 2026 Crops Circles Lab Atlas. All rights reserved in the original project material held by its respective rights holders.**
 
 Version 1.0 — 22 December 2026
 
@@ -23,14 +23,14 @@ Except where an applicable legal right or an existing third-party licence permit
 - republish, publicly redistribute, mirror, sell, sublicense or bundle original project material outside the permissions above;
 - reproduce or adapt substantial original documentation, software, original geometric reconstructions, or protected research compilations in another product, website, application or repository for public or commercial distribution;
 - commercialise or use protected project materials to build competing or derivative offerings;
-- use the CROPS-CIRCLE or Crop Circle Lab Atlas project identity, brand artwork or logo in a way that implies affiliation, endorsement or authorship;
+- use the CROPS-CIRCLE or Crops Circles Lab Atlas project identity, brand artwork or logo in a way that implies affiliation, endorsement or authorship;
 - remove or misrepresent copyright notices, attribution, source provenance or licence notices.
 
 This notice does not override GitHub's platform rights, including permitted viewing and forking through GitHub. A fork is not a grant of additional commercial or redistribution rights outside the platform.
 
 ## 4. Attribution and permissions
 
-The official project repository is https://github.com/dydycore/Crop-Circle-Lab-Atlas. If you wish to request additional permissions, use the project's public issue tracker to request a way to discuss terms privately. Do not post sensitive material or credentials in issues. No permission is implied by silence, by inclusion in the public repository, or by a reference link.
+The official project repository is https://github.com/dydycore/Crops-Circles-Lab-Atlas. If you wish to request additional permissions, use the project's public issue tracker to request a way to discuss terms privately. Do not post sensitive material or credentials in issues. No permission is implied by silence, by inclusion in the public repository, or by a reference link.
 
 Materials are provided as is, without guarantees about completeness, accuracy or fitness for a particular purpose, to the extent permitted by applicable law. Nothing in this notice limits rights that cannot legally be excluded.
 
@@ -38,7 +38,7 @@ Materials are provided as is, without guarantees about completeness, accuracy or
 
 # Avis de droits réservés — français
 
-**© 2026 Crop Circle Lab Atlas. Tous droits réservés sur le matériel original du projet détenu par les titulaires de droits concernés.**
+**© 2026 Crops Circles Lab Atlas. Tous droits réservés sur le matériel original du projet détenu par les titulaires de droits concernés.**
 
 Ce dépôt public présente CROPS-CIRCLE et ses recherches. Il ne s'agit pas d'un projet logiciel libre. La documentation publique peut être lue et téléchargée pour une consultation et une recherche personnelles non commerciales. Le partage du lien officiel avec attribution est permis.
 

@@ -1,6 +1,6 @@
 # CROPS-CIRCLE — Application licence / Licence de l'application
 
-Copyright © 2026 Crop Circle Lab Atlas. All rights reserved in original materials owned by the respective rights holders.
+Copyright © 2026 Crops Circles Lab Atlas. All rights reserved in original materials owned by the respective rights holders.
 
 **Personal, non-commercial use only.** You may download and run this official portable release, keep a personal backup, and use its functions for private study and personal research. Share the official download link rather than redistributing the package.
 
@@ -8,7 +8,7 @@ Except when independently permitted by applicable law or a third-party licence, 
 
 This licence does not claim exclusive rights to facts, ideas, mathematical relationships, public-domain works or third-party material. Third-party software, imagery, source documents and data retain their respective licences and credit requirements. See the included CROPS-CIRCLE/LIRE-MOI.txt and source references. Nothing here restricts statutory rights or the rights GitHub's terms specifically grant on its platform. The software is provided as is, without warranty to the extent permitted by law.
 
-For additional permission, contact the project through https://github.com/dydycore/Crop-Circle-Lab-Atlas/issues.
+For additional permission, contact the project through https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues.
 
 ## Français
 
