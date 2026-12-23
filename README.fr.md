@@ -20,7 +20,18 @@ https://github.com/user-attachments/assets/c25b0913-1db0-4132-a658-cd7e1a1aa4dd
 | **4 330** motifs | **6 360** signalements | **57** libellés de pays | **444** références de recherche |
 | --- | --- | --- | --- |
 
-État du projet au 22 décembre 2026. Il s'agit des comptes du catalogue de travail, pas d'un recensement mondial ni d'une authentification de chaque cas.
+Version publique du 22 décembre 2026. Il s'agit des comptes du catalogue de travail, pas d'un recensement mondial ni d'une authentification de chaque cas.
+
+### Bilan de recherche — 23 décembre 2026
+
+La banque de travail contient maintenant **4 471 recettes géométriques et 6 534 associations indexées**. Ce sont des entrées de recherche, pas 6 534 événements physiques indépendamment authentifiés. Le ZIP public reste à **4 330 recettes / 6 360 signalements indexés** jusqu'à la publication d'une version publique distincte et vérifiée.
+
+- Premier rapprochement documentaire Crop Circle Center : 7 144 notices sur 7 151 détaillées par période; 7 identités non retrouvées et 2 écarts avec le total annoncé de 7 153 restent à expliquer.
+- Les 639 assertions d'expansion MYTbrain ont été examinées : 477 rapprochements terminés pour cette passe, 124 HOLD et 38 à finaliser. Ce ne sont pas 639 nouveaux crop circles.
+- Les 153 dessins du CCC initialement sans candidat actif comprennent six déjà représentés, 70 créations humaines documentées sans lien natif exact établi, 63 dossiers incertains, 11 hors sélection ou support incertain et trois discordances éditoriales.
+- Six recettes de travail ont été corrigées sans augmenter le compteur. La recherche continue sur les géométries réellement distinctes, les alias, les archives régionales et la reproductibilité des exports.
+
+Les recettes d'étude privée, les médias de source et les contenus dont les droits de redistribution ne sont pas établis ne sont pas intégrés au ZIP public.
 
 ## Démarrage et installation
 
@@ -71,7 +82,7 @@ Réunir les observations mondiales, les photos de source, les relevés, les dime
 - **Carte mondiale :** globe, carte plane, chronologie et vues de densité ou de similitudes. Les coordonnées GPS sont distinguées des localisations approximatives.
 - **Studio :** collections, favoris, notes privées enregistrées sur l'appareil, lots, recherche, analyse, éditeur, laboratoire, animation et atelier 3D.
 - **Formats de sortie :** SVG, PDF, PNG, JPG et coloriage; dimensions personnalisées, fond transparent, contraste noir et blanc.
-- **Documentation locale :** catalogue de 998 pages et planches visuelles de 771 pages.
+- **Documentation du ZIP public :** catalogue de 998 pages et planches visuelles de 771 pages.
 
 <img src="Public-assets/app-map.png" alt="Carte mondiale interactive et précision géographique des signalements" width="100%">
 

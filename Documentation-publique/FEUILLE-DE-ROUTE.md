@@ -1,7 +1,7 @@
 # Roadmap / Feuille de route
 
-## Current snapshot (22 December 2026)
-- Working catalogue: 4,330 recipes and 6,360 indexed observations.
+## Public release snapshot (22 December 2026)
+- Public downloadable catalogue: 4,330 recipes and 6,360 indexed observations.
 - Atlas prototype: atlas statistics, searchable archive, record pages, geometry lab and research reference library.
 - 110 geometry comparison samples, 444 references indexed.
 - Continuous research into archives, provenance, exclusions, missing metadata and new candidate designs.
@@ -18,3 +18,10 @@
 
 ## Limits
 The research is not a census of the world. Online directories vary in coverage and definitions; database rows are not independent evidence. Some historical footage, plans, photographs or publications may no longer be accessible. Data may change when source evidence changes.
+
+## Research update (23 December 2026)
+- Working inventory: 4,471 recipes / 6,534 indexed associations; public snapshot kept separate.
+- First CCC reconciliation: 7,144 / 7,151 detailed period notices; unresolved source totals not treated as new formations.
+- MYTbrain expansion: 639 assertions screened; 477 resolved for this review, 124 HOLD, 38 final checks.
+- 153 initially unmatched CCC diagrams classified; prioritize the source-complete documented human designs and unresolved geometries.
+- Six local recipe corrections validated; no new count from corrections. Independently check public distribution rights before packaging.

@@ -65,3 +65,13 @@ These sources support comparative study only. A shape resembling historical symb
 No third-party imagery, papers or archives are assigned a new licence by this index. Link to original sources, identify authors and photographers when known, retain licence information, and distinguish observation from inference.
 
 Le répertoire public présente des sources choisies et des pistes d'étude. Le registre de recherche complet, les analyses internes, les notes d'agents et les recettes non publiées restent privés. Toute source additionnelle peut être proposée par [issue GitHub](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new) avec son lien, l'auteur, la date et son apport documentaire.
+
+## Additional archive cross-checks — December 2026
+
+- [MYTbrain Crop Circle Atlas](https://github.com/MYTbrain/crop-circle-atlas) — metadata assertions and geospatial provenance; compare aliases and source links, not claimed distinct formations.
+- [ICCRA United States reports](https://iccra.org/) — regional investigator records, tests and non-crop controls; separate exact case evidence from reported labels.
+- [Dutch Crop Circle Archive](https://www.dcca.nl/) — historical case reports, local date and location variants.
+- [UFO-Sverige 1993 field report index](https://www.ufo.se/index.php/cirkelfenomen/1436-cirkelsommaren-19932) — Swedish historical observations; preserve original dates, crop types and stated measurements.
+- [Kew Gardens historical account](https://www.kew.org/read-and-watch/ghost-stories-kew-gardens) — institutional source for a reported 2002 formation; report and image evidence do not establish attribution.
+
+Only the linked reference metadata is shared; no source images or private working records are redistributed.

@@ -27,11 +27,22 @@ https://github.com/user-attachments/assets/c25b0913-1db0-4132-a658-cd7e1a1aa4dd
 | :---: | :---: | :---: | :---: |
 | Geometric pattern recipes | Indexed observation records | Country labels | Research references |
 
-<sub>Working snapshot: 22 December 2026. These figures describe the project inventory, not the world's total or a count of independently authenticated field events.</sub>
+<sub>Public release snapshot: 22 December 2026. These figures describe the project inventory, not the world's total or a count of independently authenticated field events.</sub>
 
 ---
 
 **Contents:** [Quick start](#install-and-start) · [Application and screenshots](#discover-the-crops-circle-application) · [Research methodology](#research-methodology) · [Progress and objectives](#progress-and-objectives) · [Sources and documentation](#explore-more) · [Contribute](#contribute-to-a-better-atlas)
+
+### Research update — 23 December 2026
+
+The working research inventory now contains **4,471 geometric recipes and 6,534 indexed associations**. These are internal research counts, not a claim of 6,534 independent field events. The downloadable public snapshot remains **4,330 recipes / 6,360 indexed observations** until a separately verified public package is released.
+
+- A first documentary reconciliation of Crop Circle Center covers 7,144 of 7,151 period-level notices (the publisher's headline is 7,153). The seven unlocated identities and two headline-count discrepancies remain unresolved.
+- All 639 expansion assertions from MYTbrain have received a first cross-check: 477 resolved for that review, 124 held pending evidence and 38 requiring final checks. These are assertions, not new formations.
+- A targeted queue of 153 originally unmatched CCC diagrams now distinguishes six represented records, 70 documented human designs pending exact native linkage, 63 uncertain cases, 11 outside the selection or unsupported, and three editorial discrepancies.
+- Six existing working recipes have been improved against documentary sources; their correction does not increase the motif count. Ongoing work focuses on independently supported geometry, cross-site aliases, regional archives and reproducible exports.
+
+Private analytical reconstructions, source media and records with unresolved redistribution rights are not included in the public release. The public release and the working inventory are maintained separately.
 
 ## Install and start
 
@@ -105,7 +116,7 @@ The desktop research studio is a portable browser application. Its searchable co
 | **Editor & laboratory** | Work with reconstructed geometric paths and overlays; explore visual comparisons, scale, reflection and rotation where the tool provides them. |
 | **Animation & 3D workshop** | Creative exploration of geometric forms; supplementary visual experimentation rather than evidence of a field event. |
 | **Exports** | SVG, PDF, PNG, JPG and colouring formats; custom dimensions, black/white palettes and transparent backgrounds. |
-| **Reference documents** | A 998-page documentary catalogue and a 771-page geometric visual-plate collection in the current local edition. |
+| **Reference documents** | A 998-page documentary catalogue and a 771-page geometric visual-plate collection in the downloadable public edition. |
 
 ## Export the patterns — from research to creative work
 
