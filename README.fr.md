@@ -11,9 +11,9 @@
 
 ## Bande-annonce officielle — fonctionnement réel de l’application
 
-[**Regarder la nouvelle démo avec le son**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crops-Circles-Lab-Atlas-Trailer-2026-12-23.mp4) · [Télécharger le MP4 1080p](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crops-Circles-Lab-Atlas-Trailer-2026-12-23.mp4)
+[**Regarder avec le son (lecteur direct)**](https://github.com/user-attachments/assets/f6986cc5-0879-4d85-b4f8-84d86b0dc94f) · [Télécharger le MP4 1080p](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crops-Circles-Lab-Atlas-Trailer-2026-12-23.mp4)
 
-[![Nouvelle bande-annonce CROPS-CIRCLE — lire la vidéo](Public-assets/trailer-cover.png)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crops-Circles-Lab-Atlas-Trailer-2026-12-23.mp4)
+https://github.com/user-attachments/assets/f6986cc5-0879-4d85-b4f8-84d86b0dc94f
 
 *2 min 26 s · 1080p · narration ElevenLabs et musique originale conservées · véritable interface publique.*
 
