@@ -25,3 +25,8 @@ The research is not a census of the world. Online directories vary in coverage a
 - MYTbrain expansion: 639 assertions screened; 477 resolved for this review, 124 HOLD, 38 final checks.
 - 153 initially unmatched CCC diagrams classified; prioritize the source-complete documented human designs and unresolved geometries.
 - Six local recipe corrections validated; no new count from corrections. Independently check public distribution rights before packaging.
+
+## Public UI release (23 December 2026)
+- Updated compact navigation, grouped family selection, bilingual shape search, advanced filters and responsive gallery fit.
+- Public data payloads and two reference PDFs are byte-identical to the previous public edition; no unpublished recipe or private registry is redistributed.
+- Verified actual launcher, 4,330 recipes / 6,360 observation associations, and SVG/PDF/PNG/JPG exports with no browser errors in exercised flows.

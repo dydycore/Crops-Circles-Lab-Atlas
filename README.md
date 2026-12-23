@@ -4,30 +4,30 @@
 
 # Crops Circles Lab Atlas
 
-[![Full portable ZIP](https://img.shields.io/badge/Download-Full%20application-2c876a?style=for-the-badge)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip)
-[![Windows](https://img.shields.io/badge/Windows-CMD%20launcher-0078D4?style=flat-square)](START-CROPS-CIRCLE.cmd) [![Licence](https://img.shields.io/badge/License-Personal%20research-orange?style=flat-square)](APPLICATION-LICENSE.md) [![Release](https://img.shields.io/badge/Release-v2026.12.22-545e77?style=flat-square)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.22)
+[![Full portable ZIP](https://img.shields.io/badge/Download-Full%20application-2c876a?style=for-the-badge)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip)
+[![Windows](https://img.shields.io/badge/Windows-CMD%20launcher-0078D4?style=flat-square)](START-CROPS-CIRCLE.cmd) [![Licence](https://img.shields.io/badge/License-Personal%20research-orange?style=flat-square)](APPLICATION-LICENSE.md) [![Release](https://img.shields.io/badge/Release-v2026.12.23-545e77?style=flat-square)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23)
 
 **Explore the patterns. Trace the evidence. Compare the geometry.**
 
 An independent international crop circle research project, historical agroglyph archive, geometric reconstruction studio and evidence-based reference for the study of mysterious field formations.
 
-[**Start / Installation**](#install-and-start) · [**Download full application**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip) · [**Windows launcher**](START-CROPS-CIRCLE.cmd) · [**Public sources**](Documentation-publique/SOURCES.md) · [**License**](LICENSE.md) · [**Download project documentation**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [**Français**](README.fr.md) · [Report a correction](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
+[**Start / Installation**](#install-and-start) · [**Download full application**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip) · [**Windows launcher**](START-CROPS-CIRCLE.cmd) · [**Public sources**](Documentation-publique/SOURCES.md) · [**License**](LICENSE.md) · [**Download project documentation**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [**Français**](README.fr.md) · [Report a correction](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
 
 </div>
 
 ## Official trailer — see the actual application in action
 
-[**Watch with sound (direct player)**](https://github.com/user-attachments/assets/c25b0913-1db0-4132-a658-cd7e1a1aa4dd) - GitHub starts its embedded player muted.
+[**Play the updated trailer with sound**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crops-Circles-Lab-Atlas-Trailer-2026-12-23.mp4) · [Download 1080p MP4](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crops-Circles-Lab-Atlas-Trailer-2026-12-23.mp4)
 
-https://github.com/user-attachments/assets/c25b0913-1db0-4132-a658-cd7e1a1aa4dd
+[![Updated CROPS-CIRCLE trailer — play video](Public-assets/trailer-cover.png)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crops-Circles-Lab-Atlas-Trailer-2026-12-23.mp4)
 
-[Download the narrated trailer (MP4)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crops-Circles-Lab-Atlas-Trailer.mp4) · 2 min 26 s · 1080p · original music · ElevenLabs narration · English voice with bilingual chapter captions.
+*2 min 26 s · 1080p · original ElevenLabs narration and music · actual public UI recut.*
 
 | **4,330** | **6,360** | **57** | **444** |
 | :---: | :---: | :---: | :---: |
 | Geometric pattern recipes | Indexed observation records | Country labels | Research references |
 
-<sub>Public release snapshot: 22 December 2026. These figures describe the project inventory, not the world's total or a count of independently authenticated field events.</sub>
+<sub>Public interface release: 23 December 2026; verified dataset from 22 December 2026. These figures describe the project inventory, not the world's total or a count of independently authenticated field events.</sub>
 
 ---
 
@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/c25b0913-1db0-4132-a658-cd7e1a1aa4dd
 
 ### Research update — 23 December 2026
 
-The working research inventory now contains **4,471 geometric recipes and 6,534 indexed associations**. These are internal research counts, not a claim of 6,534 independent field events. The downloadable public snapshot remains **4,330 recipes / 6,360 indexed observations** until a separately verified public package is released.
+The working research inventory now contains **4,471 geometric recipes and 6,534 indexed associations**. These are internal research counts, not a claim of 6,534 independent field events. The public release dated 23 December includes the new interface and the verified public dataset of **4,330 recipes / 6,360 indexed observations**. New private research is intentionally excluded.
 
 - A first documentary reconciliation of Crop Circle Center covers 7,144 of 7,151 period-level notices (the publisher's headline is 7,153). The seven unlocated identities and two headline-count discrepancies remain unresolved.
 - All 639 expansion assertions from MYTbrain have received a first cross-check: 477 resolved for that review, 124 held pending evidence and 38 requiring final checks. These are assertions, not new formations.
@@ -50,7 +50,7 @@ Private analytical reconstructions, source media and records with unresolved red
 
 **No Python, Node.js, Git, administrator privileges or installation required.**
 
-1. [**Download the full application ZIP**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip).
+1. [**Download the full application ZIP**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip).
 2. Right-click the ZIP → **Extract All…** and open the extracted folder.
 3. Double-click **START-CROPS-CIRCLE.cmd**. The real application opens in your default browser.
 4. To use Chrome or Edge specifically, open `CROPS-CIRCLE/CROPS-CIRCLE.html` with that browser.
@@ -60,9 +60,9 @@ Private analytical reconstructions, source media and records with unresolved red
 Open PowerShell and paste these commands (use a new destination folder if you already have an older installation):
 
 ```powershell
-$zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-2026-12-22.zip"
+$zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-2026-12-23.zip"
 $dest = Join-Path $HOME "Crop-Circle-Lab-Atlas"
-Invoke-WebRequest "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip" -OutFile $zip
+Invoke-WebRequest "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip" -OutFile $zip
 Expand-Archive -LiteralPath $zip -DestinationPath $dest
 & (Join-Path $dest "START-CROPS-CIRCLE.cmd")
 ```
@@ -72,7 +72,7 @@ Expand-Archive -LiteralPath $zip -DestinationPath $dest
 Download and extract the same ZIP, then open `CROPS-CIRCLE/CROPS-CIRCLE.html` in Chrome, Chromium or Edge. On Linux/macOS, you can also use the terminal:
 
 ```bash
-curl -fL -o Crop-Circle-Lab-Atlas.zip "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip"
+curl -fL -o Crop-Circle-Lab-Atlas.zip "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip"
 unzip Crop-Circle-Lab-Atlas.zip -d Crop-Circle-Lab-Atlas
 ```
 
@@ -85,7 +85,7 @@ Open the HTML from that new folder. (The Windows CMD launcher is not needed.)
 - Keep the application HTML and the two PDFs in their original folder.
 - Catalogue and geometry work locally; linked web references need internet.
 - Back up personal notes and variants before changing browser or computer.
-- The GitHub **Code → Download ZIP** archive contains documentation and launchers only. Use the [official application release](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.22) for the complete catalogue.
+- The GitHub **Code → Download ZIP** archive contains documentation and launchers only. Use the [official application release](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23) for the complete catalogue.
 - See the [application licence](APPLICATION-LICENSE.md) and [repository rights notice](LICENSE.md). Personal non-commercial use only; no redistribution under the project's proprietary licence.
 
 ## The mystery deserves good documentation
@@ -101,6 +101,14 @@ It is built for crop circle enthusiasts, geometry researchers, citizen scientist
 <img src="Public-assets/app-home.png" alt="Actual CROPS-CIRCLE application interface" width="100%">
 
 *Actual application screenshot. The individual drawings are reconstructed geometric recipes, not original aerial photographs.*
+
+**New interface (23 December):** a compact toolbar, one hierarchical family selector with selectable parent groups and subfamilies, advanced filters, bilingual shape synonym search, and a gallery that fits cards to the viewport. The public release does not include the private attribution registry. Status groups can overlap when associated observations differ.
+
+| Family selector | Shape search |
+| --- | --- |
+| <img src="Public-assets/app-family-menu.png" alt="Actual hierarchical family selection" width="100%"> | <img src="Public-assets/app-shape-search.png" alt="Actual hexagon shape search" width="100%"> |
+
+<img src="Public-assets/app-filters.png" alt="Actual advanced filters" width="100%">
 
 The desktop research studio is a portable browser application. Its searchable collection links geometric patterns to occurrence records, families, source references and export tools. It includes English and French controls and can run locally without signing in. This repository documents the existing application and research project. The complete catalogue is available in the official release ZIP; the repository documentation archive alone does not contain the application.
 
@@ -201,7 +209,7 @@ For comparisons, preserve the source scale where known and distinguish true, gri
 
 ## Cite this release and report corrections
 
-**Suggested citation:** Crops Circles Lab Atlas (2026). *Crops Circles Lab Atlas / CROPS-CIRCLE*, version v2026.12.22 (22 December 2026), portable application and documentary catalogue. GitHub. [Versioned release](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.22).
+**Suggested citation:** Crops Circles Lab Atlas (2026). *Crops Circles Lab Atlas / CROPS-CIRCLE*, version v2026.12.23 (22 December 2026), portable application and documentary catalogue. GitHub. [Versioned release](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23).
 
 For a specific claim, add the motif or observation ID, the original source author, title, date and page or link, and your access date. Cite original photographers and researchers separately. The atlas citation does not replace source attribution or grant a new licence. No DOI or independent peer-review claim is made for this release. See [CITATION.cff](CITATION.cff) for machine-readable project citation metadata.
 

@@ -2,29 +2,29 @@
 
 # Crops Circles Lab Atlas
 
-[![ZIP complet](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Application%20compl%C3%A8te-2c876a?style=for-the-badge)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip)
+[![ZIP complet](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Application%20compl%C3%A8te-2c876a?style=for-the-badge)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip)
 [![Windows](https://img.shields.io/badge/Windows-Lanceur%20CMD-0078D4?style=flat-square)](START-CROPS-CIRCLE.cmd) [![Licence](https://img.shields.io/badge/Licence-Recherche%20personnelle-orange?style=flat-square)](APPLICATION-LICENSE.md)
 
 **Explorer les motifs, retracer les preuves, comparer la géométrie.** Un projet indépendant de recherche mondiale sur les crop circles et les agroglyphes.
 
-[**Démarrage / Installation**](#démarrage-et-installation) · [**Télécharger l’application complète**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip) · [**Lanceur Windows**](START-CROPS-CIRCLE.cmd) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
+[**Démarrage / Installation**](#démarrage-et-installation) · [**Télécharger l’application complète**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip) · [**Lanceur Windows**](START-CROPS-CIRCLE.cmd) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
 
 ## Bande-annonce officielle — fonctionnement réel de l’application
 
-[**Regarder avec le son (lecteur direct)**](https://github.com/user-attachments/assets/c25b0913-1db0-4132-a658-cd7e1a1aa4dd) - Le lecteur GitHub integre demarre en sourdine.
+[**Regarder la nouvelle démo avec le son**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crops-Circles-Lab-Atlas-Trailer-2026-12-23.mp4) · [Télécharger le MP4 1080p](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crops-Circles-Lab-Atlas-Trailer-2026-12-23.mp4)
 
-https://github.com/user-attachments/assets/c25b0913-1db0-4132-a658-cd7e1a1aa4dd
+[![Nouvelle bande-annonce CROPS-CIRCLE — lire la vidéo](Public-assets/trailer-cover.png)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crops-Circles-Lab-Atlas-Trailer-2026-12-23.mp4)
 
-[Télécharger la bande-annonce (MP4)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crops-Circles-Lab-Atlas-Trailer.mp4) · 2 min 26 s · 1080p · musique originale · voix ElevenLabs · narration anglaise, chapitres bilingues.
+*2 min 26 s · 1080p · narration ElevenLabs et musique originale conservées · véritable interface publique.*
 
 | **4 330** motifs | **6 360** signalements | **57** libellés de pays | **444** références de recherche |
 | --- | --- | --- | --- |
 
-Version publique du 22 décembre 2026. Il s'agit des comptes du catalogue de travail, pas d'un recensement mondial ni d'une authentification de chaque cas.
+Nouvelle interface publique du 23 décembre 2026, données vérifiées du 22 décembre 2026. Il s'agit des comptes du catalogue de travail, pas d'un recensement mondial ni d'une authentification de chaque cas.
 
 ### Bilan de recherche — 23 décembre 2026
 
-La banque de travail contient maintenant **4 471 recettes géométriques et 6 534 associations indexées**. Ce sont des entrées de recherche, pas 6 534 événements physiques indépendamment authentifiés. Le ZIP public reste à **4 330 recettes / 6 360 signalements indexés** jusqu'à la publication d'une version publique distincte et vérifiée.
+La banque de travail contient maintenant **4 471 recettes géométriques et 6 534 associations indexées**. Ce sont des entrées de recherche, pas 6 534 événements physiques indépendamment authentifiés. La version publique du 23 décembre contient la nouvelle interface et la banque publique vérifiée de **4 330 recettes / 6 360 signalements indexés**. Les nouvelles recherches privées sont volontairement exclues.
 
 - Premier rapprochement documentaire Crop Circle Center : 7 144 notices sur 7 151 détaillées par période; 7 identités non retrouvées et 2 écarts avec le total annoncé de 7 153 restent à expliquer.
 - Les 639 assertions d'expansion MYTbrain ont été examinées : 477 rapprochements terminés pour cette passe, 124 HOLD et 38 à finaliser. Ce ne sont pas 639 nouveaux crop circles.
@@ -39,7 +39,7 @@ Les recettes d'étude privée, les médias de source et les contenus dont les dr
 
 **Aucun logiciel à installer, aucune dépendance ni privilège administrateur requis.**
 
-1. [**Télécharger le ZIP complet de l'application**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip).
+1. [**Télécharger le ZIP complet de l'application**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip).
 2. Clic droit sur le ZIP → **Extraire tout…**. Ouvre le dossier extrait.
 3. Double-clique sur **START-CROPS-CIRCLE.cmd** : la vraie application s'ouvre dans ton navigateur.
 4. Pour utiliser Chrome ou Edge, ouvre directement `CROPS-CIRCLE/CROPS-CIRCLE.html` avec ce navigateur.
@@ -49,9 +49,9 @@ Les recettes d'étude privée, les médias de source et les contenus dont les dr
 Ouvre PowerShell et colle les commandes suivantes (choisis un nouveau dossier si une version est déjà installée) :
 
 ```powershell
-$zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-2026-12-22.zip"
+$zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-2026-12-23.zip"
 $dest = Join-Path $HOME "Crop-Circle-Lab-Atlas"
-Invoke-WebRequest "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.22/Crop-Circle-Lab-Atlas-2026-12-22.zip" -OutFile $zip
+Invoke-WebRequest "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip" -OutFile $zip
 Expand-Archive -LiteralPath $zip -DestinationPath $dest
 & (Join-Path $dest "START-CROPS-CIRCLE.cmd")
 ```
@@ -66,7 +66,7 @@ Télécharge et décompresse le même ZIP, puis ouvre `CROPS-CIRCLE/CROPS-CIRCLE
 - Téléchargement d'environ 100 Mo; prévoir 250 Mo d'espace libre.
 - Garde le HTML et les deux PDF ensemble. Les dessins fonctionnent hors ligne, les liens web nécessitent Internet.
 - Sauvegarde tes variantes et notes avant de changer de navigateur ou d'ordinateur.
-- **Code → Download ZIP** sur GitHub télécharge seulement la documentation et les lanceurs. Le catalogue complet est dans la [version officielle](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.22).
+- **Code → Download ZIP** sur GitHub télécharge seulement la documentation et les lanceurs. Le catalogue complet est dans la [version officielle](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23).
 - Consulte la [licence de l'application](APPLICATION-LICENSE.md) et l'[avis de droits](LICENSE.md). Usage personnel non commercial.
 
 ## La vision
@@ -76,6 +76,14 @@ Réunir les observations mondiales, les photos de source, les relevés, les dime
 ## L'application CROPS-CIRCLE
 
 <img src="Public-assets/app-home.png" alt="Actual CROPS-CIRCLE application interface" width="100%">
+
+**Nouvelle interface (23 décembre) :** barre compacte, un menu hiérarchique de familles/sous-familles, filtres avancés, recherche de formes bilingue et galerie ajustée à la fenêtre. Le registre privé des attributions n’est pas inclus; les catégories d’état peuvent se chevaucher lorsque les observations associées diffèrent.
+
+| Menu des familles | Recherche de forme |
+| --- | --- |
+| <img src="Public-assets/app-family-menu.png" width="100%" alt="Menu des familles réel"> | <img src="Public-assets/app-shape-search.png" width="100%" alt="Recherche hexagone réelle"> |
+
+<img src="Public-assets/app-filters.png" width="100%" alt="Filtres avancés réels">
 
 - **Galerie et recherche :** 4 330 géométries, filtres par famille, lieu, date, source, crédit et références.
 - **Catalogue documentaire :** fiches, signalements, dimensions, sources, planches et motifs reliés.
@@ -142,7 +150,7 @@ Pour comparer des formes, conserve l'échelle de la source lorsqu'elle est connu
 
 ## Citer cette version et proposer une correction
 
-**Citation suggérée :** Crops Circles Lab Atlas (2026). *Crops Circles Lab Atlas / CROPS-CIRCLE*, version v2026.12.22 (22 décembre 2026), application portable et catalogue documentaire. GitHub. [Version datée](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.22).
+**Citation suggérée :** Crops Circles Lab Atlas (2026). *Crops Circles Lab Atlas / CROPS-CIRCLE*, version v2026.12.23 (22 décembre 2026), application portable et catalogue documentaire. GitHub. [Version datée](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23).
 
 Pour une affirmation précise, indique aussi l'identifiant du motif ou du signalement, l'auteur de la source originale, son titre, sa date, sa page ou son lien et la date de consultation. Cite séparément les photographes et auteurs des sources originales. La citation de l'atlas ne remplace pas ces crédits et ne confère aucune nouvelle licence. Aucun DOI ni évaluation indépendante par les pairs n'est revendiqué pour cette version. Le fichier [CITATION.cff](CITATION.cff) contient les métadonnées de citation lisibles par les outils.
 
