@@ -21,7 +21,7 @@ An independent international crop circle research project, historical agroglyph 
 
 https://github.com/user-attachments/assets/f6986cc5-0879-4d85-b4f8-84d86b0dc94f
 
-*2 min 26 s · 1080p · original ElevenLabs narration and music · actual public UI recut.*
+*2 min 26 s · inline preview 720p; downloadable master 1080p · original ElevenLabs narration and music · actual public UI recut. GitHub may start its embedded player muted; use the direct player or unmute.*
 
 | **4,330** | **6,360** | **57** | **444** |
 | :---: | :---: | :---: | :---: |
@@ -209,7 +209,7 @@ For comparisons, preserve the source scale where known and distinguish true, gri
 
 ## Cite this release and report corrections
 
-**Suggested citation:** Crops Circles Lab Atlas (2026). *Crops Circles Lab Atlas / CROPS-CIRCLE*, version v2026.12.23 (22 December 2026), portable application and documentary catalogue. GitHub. [Versioned release](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23).
+**Suggested citation:** Crops Circles Lab Atlas (2026). *Crops Circles Lab Atlas / CROPS-CIRCLE*, version v2026.12.23 (23 December 2026), portable application and documentary catalogue. GitHub. [Versioned release](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23).
 
 For a specific claim, add the motif or observation ID, the original source author, title, date and page or link, and your access date. Cite original photographers and researchers separately. The atlas citation does not replace source attribution or grant a new licence. No DOI or independent peer-review claim is made for this release. See [CITATION.cff](CITATION.cff) for machine-readable project citation metadata.
 

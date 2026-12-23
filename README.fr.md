@@ -15,7 +15,7 @@
 
 https://github.com/user-attachments/assets/f6986cc5-0879-4d85-b4f8-84d86b0dc94f
 
-*2 min 26 s · 1080p · narration ElevenLabs et musique originale conservées · véritable interface publique.*
+*2 min 26 s · aperçu intégré 720p, master téléchargeable 1080p · narration ElevenLabs et musique originale conservées. GitHub peut démarrer le lecteur intégré en sourdine; utiliser le lecteur direct ou activer le son.*
 
 | **4 330** motifs | **6 360** signalements | **57** libellés de pays | **444** références de recherche |
 | --- | --- | --- | --- |
@@ -150,7 +150,7 @@ Pour comparer des formes, conserve l'échelle de la source lorsqu'elle est connu
 
 ## Citer cette version et proposer une correction
 
-**Citation suggérée :** Crops Circles Lab Atlas (2026). *Crops Circles Lab Atlas / CROPS-CIRCLE*, version v2026.12.23 (22 décembre 2026), application portable et catalogue documentaire. GitHub. [Version datée](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23).
+**Citation suggérée :** Crops Circles Lab Atlas (2026). *Crops Circles Lab Atlas / CROPS-CIRCLE*, version v2026.12.23 (23 décembre 2026), application portable et catalogue documentaire. GitHub. [Version datée](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23).
 
 Pour une affirmation précise, indique aussi l'identifiant du motif ou du signalement, l'auteur de la source originale, son titre, sa date, sa page ou son lien et la date de consultation. Cite séparément les photographes et auteurs des sources originales. La citation de l'atlas ne remplace pas ces crédits et ne confère aucune nouvelle licence. Aucun DOI ni évaluation indépendante par les pairs n'est revendiqué pour cette version. Le fichier [CITATION.cff](CITATION.cff) contient les métadonnées de citation lisibles par les outils.
 
