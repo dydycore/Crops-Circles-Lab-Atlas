@@ -7,7 +7,7 @@
 
 **Explorer les motifs, retracer les preuves, comparer la géométrie.** Un projet indépendant de recherche mondiale sur les crop circles et les agroglyphes.
 
-[**Démarrage / Installation**](#démarrage-et-installation) · [**Télécharger l’application complète**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip) · [**Lanceur Windows**](START-CROPS-CIRCLE.cmd) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
+[**Démarrage / Installation**](#démarrage-et-installation) · [**Télécharger l’application complète**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip) · [**Lanceur Windows**](START-CROPS-CIRCLE.cmd) · [**Sources publiques**](Documentation-publique/SOURCES.md) · [**Licence**](LICENSE.md) · [**Télécharger la documentation du projet**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Versions de l'application](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [Présentation principale](README.md) · [Signaler une erreur (ticket GitHub public)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
 
 ## Bande-annonce officielle — fonctionnement réel de l’application
 
@@ -20,11 +20,17 @@ https://github.com/user-attachments/assets/f6986cc5-0879-4d85-b4f8-84d86b0dc94f
 | **4 330** motifs | **6 360** signalements | **57** libellés de pays | **444** références de recherche |
 | --- | --- | --- | --- |
 
-Nouvelle interface publique du 23 décembre 2026, données vérifiées du 22 décembre 2026. Il s'agit des comptes du catalogue de travail, pas d'un recensement mondial ni d'une authentification de chaque cas.
+Nouvelle interface publique du 23 décembre 2026, données vérifiées du 22 décembre 2026. Il s’agit des comptes de la version publique téléchargeable, pas d’un recensement mondial ni d’une authentification de chaque cas.
 
-### Bilan de recherche — 23 décembre 2026
+### Bilan de recherche — 25 décembre 2026
 
-La banque de travail contient maintenant **4 471 recettes géométriques et 6 534 associations indexées**. Ce sont des entrées de recherche, pas 6 534 événements physiques indépendamment authentifiés. La version publique du 23 décembre contient la nouvelle interface et la banque publique vérifiée de **4 330 recettes / 6 360 signalements indexés**. Les nouvelles recherches privées sont volontairement exclues.
+La banque de travail contient **4 541 recettes géométriques et 6 605 associations indexées**, avec **4 066 fiches documentaires revues** et **1 007 répertoires ou publications de référence indexés**. Depuis le bilan de travail du 23 décembre, cela représente +70 recettes et +71 associations, et non 71 nouveaux événements physiques authentifiés.
+
+L’application téléchargeable demeure **v2026.12.23 — 4 330 recettes / 6 360 signalements indexés**. La mise à jour du 25 décembre concerne seulement la documentation; le ZIP, l’interface, la vidéo et la citation de la version restent inchangés. Les reconstructions non publiées, les images de source et les dossiers incertains ne sont pas distribués. Les recherches récentes portent sur les photographies de presse historiques, la récupération des sources, les doublons et les attributions. Une nouvelle source pour une fiche existante n’est pas un nouveau motif; les dossiers incertains restent à vérifier, hors compte.
+
+### Bilan de travail précédent — 23 décembre 2026
+
+La banque de travail contenait **4 471 recettes géométriques et 6 534 associations indexées**. Ce sont des entrées de recherche, pas 6 534 événements physiques indépendamment authentifiés. La version publique du 23 décembre contient la nouvelle interface et la banque publique vérifiée de **4 330 recettes / 6 360 signalements indexés**. Les nouvelles recherches privées sont volontairement exclues.
 
 - Premier rapprochement documentaire Crop Circle Center : 7 144 notices sur 7 151 détaillées par période; 7 identités non retrouvées et 2 écarts avec le total annoncé de 7 153 restent à expliquer.
 - Les 639 assertions d'expansion MYTbrain ont été examinées : 477 rapprochements terminés pour cette passe, 124 HOLD et 38 à finaliser. Ce ne sont pas 639 nouveaux crop circles.
@@ -46,14 +52,35 @@ Les recettes d'étude privée, les médias de source et les contenus dont les dr
 
 ### Installation en PowerShell — commandes à copier
 
-Ouvre PowerShell et colle les commandes suivantes (choisis un nouveau dossier si une version est déjà installée) :
+Ouvre PowerShell et colle les commandes suivantes. Elles créent un dossier neuf au nom unique, vérifient le SHA-256 officiel et arrêtent l’installation si le téléchargement ou l’extraction échoue. Aucun dossier existant n’est écrasé.
 
 ```powershell
-$zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-2026-12-23.zip"
-$dest = Join-Path $HOME "Crop-Circle-Lab-Atlas"
-Invoke-WebRequest "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip" -OutFile $zip
-Expand-Archive -LiteralPath $zip -DestinationPath $dest
-& (Join-Path $dest "START-CROPS-CIRCLE.cmd")
+& {
+  $ErrorActionPreference = 'Stop'
+  $id = [guid]::NewGuid().ToString('N').Substring(0,8)
+  $zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-$id.zip"
+  $dest = Join-Path $HOME "Crop-Circle-Lab-Atlas-2026-12-23-$id"
+  if ((Test-Path -LiteralPath $dest) -or (Test-Path -LiteralPath $zip)) {
+    throw "Destination already exists / Destination déjà utilisée."
+  }
+  try {
+    Invoke-WebRequest -Uri "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip" -OutFile $zip -ErrorAction Stop
+    if ((Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash -ne "3D00A2E268C680A8C9D25619C46894903D9004687994CA41E4E498FC23BCDE5D") {
+      throw "Checksum mismatch / Empreinte SHA256 incorrecte."
+    }
+    Expand-Archive -LiteralPath $zip -DestinationPath $dest -ErrorAction Stop
+    $start = Join-Path $dest "START-CROPS-CIRCLE.cmd"
+    $app = Join-Path $dest "CROPS-CIRCLE\CROPS-CIRCLE.html"
+    if (!(Test-Path -LiteralPath $start -PathType Leaf) -or !(Test-Path -LiteralPath $app -PathType Leaf)) {
+      throw "Incomplete archive / Archive incomplète."
+    }
+    & $start
+  } finally {
+    if (Test-Path -LiteralPath $zip -PathType Leaf) {
+      Remove-Item -LiteralPath $zip -ErrorAction Stop
+    }
+  }
+}
 ```
 
 ### macOS / Linux
@@ -65,7 +92,7 @@ Télécharge et décompresse le même ZIP, puis ouvre `CROPS-CIRCLE/CROPS-CIRCLE
 - Navigateur moderne; WebGL pour l'atelier 3D.
 - Téléchargement d'environ 100 Mo; prévoir 250 Mo d'espace libre.
 - Garde le HTML et les deux PDF ensemble. Les dessins fonctionnent hors ligne, les liens web nécessitent Internet.
-- Sauvegarde tes variantes et notes avant de changer de navigateur ou d'ordinateur.
+- **Avant une mise à jour :** garde ton ancien dossier et ton profil de navigateur. Utilise l’icône de sauvegarde de l’application pour enregistrer tes données personnelles dans une copie du HTML. Garde cette copie séparément; elle contient aussi sa propre version de catalogue. N’écrase pas le nouveau HTML avec l’ancien. Un test contrôlé sur un favori, une note et une variante factices a confirmé la réouverture des données sauvegardées dans un profil isolé pour cette version; la migration automatique vers un catalogue d’une autre version n’est pas vérifiée. Le stockage du navigateur seul n’est pas une sauvegarde fiable entre profils ou appareils.
 - **Code → Download ZIP** sur GitHub télécharge seulement la documentation et les lanceurs. Le catalogue complet est dans la [version officielle](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23).
 - Consulte la [licence de l'application](APPLICATION-LICENSE.md) et l'[avis de droits](LICENSE.md). Usage personnel non commercial.
 
@@ -156,14 +183,14 @@ Pour une affirmation précise, indique aussi l'identifiant du motif ou du signal
 
 Pour reproduire une comparaison, utilise la version datée plutôt qu'une branche évolutive et note l'identifiant, les réglages et les transformations utilisés dans la reconstruction exportée.
 
-**Processus de correction :** [Ouvre une issue](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new) avec la valeur actuelle, la correction proposée, le lien de preuve, l'identifiant et la version. Indique les incertitudes. Ne publie pas de renseignements privés, d'images protégées sans permission ni d'accusations non étayées. La proposition est vérifiée contre la source, les occurrences et les géométries reliées avant intégration à un futur instantané révisé. Les citations des versions précédentes restent disponibles pour comparaison; une modification en préparation n'est pas une modification publiée.
+**Processus de correction :** [Ouvre un ticket GitHub public](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new) avec la valeur actuelle, la correction proposée, le lien de preuve, l'identifiant et la version. Indique les incertitudes. Les tickets GitHub sont publics et nécessitent un compte pour publier. Ne publie ni coordonnées personnelles, ni dossiers privés, ni images protégées sans permission, ni accusations non étayées. Fournis plutôt des liens vers les preuves publiques. La proposition est vérifiée contre la source, les occurrences et les géométries reliées avant intégration à un futur instantané révisé. Les citations des versions précédentes restent disponibles pour comparaison; une modification en préparation n'est pas une modification publiée.
 
 ## Avancement et objectifs
 
-- Banque : **4 330 géométries** et **6 360 signalements indexés**.
-- Recherche : **1 195 notes d'agents**, **1 878 pistes documentaires**, **444 références sur les théories et travaux de recherche**.
-- Registre d'attribution : **241 notices**, incluant des attributions à vérifier, pas uniquement des fabrications humaines confirmées.
-- Nouveau lot : **1/10** géométries candidates validées au moment de la mise à jour.
+- Version publique du 23 décembre : **4 330 géométries** et **6 360 signalements indexés**. Voir le bilan de travail du 25 décembre ci-dessus pour les données de recherche.
+- Recherche (bilan historique du 22 décembre) : **1 195 notes d'agents**, **1 878 pistes documentaires**, **444 références sur les théories et travaux de recherche**.
+- Registre d'attribution (bilan du 22 décembre) : **241 notices**, incluant des attributions à vérifier, pas uniquement des fabrications humaines confirmées.
+- Nouveau lot : **1/10** géométries candidates au bilan historique du 22 décembre; les dossiers en vérification ne sont pas comptabilisés.
 - Orientation : rechercher le nord vrai, magnétique ou de grille, l'axe, l'incertitude et la preuve.
 - Continuer les recherches internationales (archives locales, catalogues anciens, presse et documents d'origine), enrichir le contexte de chaque motif et établir les récurrences.
 - Constituer une bibliothèque de sources sur les mathématiques, la géométrie sacrée, la cymatique, les vibrations, la symbolique culturelle et astronomique, les formations humaines et les diverses hypothèses. Recueillir les sources avant l'interprétation.
@@ -177,6 +204,6 @@ Pour reproduire une comparaison, utilise la version datée plutôt qu'une branch
 - [Sources et crédits](Documentation-publique/SOURCES.md)
 - [Comment contribuer](CONTRIBUTING.md)
 
-Signale une erreur ou une source en créant une [issue](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new). Indique la date, le lieu, les références, les preuves et les incertitudes. Les corrections documentées et les fabrications humaines confirmées sont aussi importantes que les nouveaux motifs. Les images de source restent attribuées à leurs auteurs; les droits des tiers et la vie privée sont respectés. Voir [LICENSE.md](LICENSE.md).
+Signale une erreur ou une source en créant un [ticket GitHub public](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new). Indique la date, le lieu, les références, les preuves et les incertitudes. Les corrections documentées et les fabrications humaines confirmées sont aussi importantes que les nouveaux motifs. Les images de source restent attribuées à leurs auteurs; les droits des tiers et la vie privée sont respectés. Voir [LICENSE.md](LICENSE.md).
 
 **Ajoute une étoile au projet GitHub pour suivre son évolution.**

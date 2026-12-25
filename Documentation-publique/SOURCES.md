@@ -11,6 +11,7 @@ This is a selected, evolving public reference index for independent investigatio
 | [Crop Circle Research Archive](https://circleresearcharchive.com/) | Historical documents, archival collections, field reports and researchers' papers. |
 | [ICCRA](https://iccra.org/) | International reports and field documentation. |
 | [The Croppie](https://thecroppie.com/) | Historical context, repeated designs and circle-making research; case-specific claims require verification. |
+| [The Croppie — documents archive](https://thecroppie.com/2021/12/26/documents-archive/) | Historical periodicals; cite original issue, page and creator. An accessible scan is not permission to reprint its images. |
 | [Crop Circle Quest](https://www.cropcirclequest.com/) | Photographs and measured reports, including Canadian cases. |
 | [Archives for the Unexplained](https://files.afu.se/) | Scanned historic publications; identify original issue and page. |
 | [BUFORA publication archive](https://bufora.org.uk/documents/) | Historical reports and research publications. |

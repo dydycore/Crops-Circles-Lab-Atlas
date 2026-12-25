@@ -30,3 +30,10 @@ The research is not a census of the world. Online directories vary in coverage a
 - Updated compact navigation, grouped family selection, bilingual shape search, advanced filters and responsive gallery fit.
 - Public data payloads and two reference PDFs are byte-identical to the previous public edition; no unpublished recipe or private registry is redistributed.
 - Verified actual launcher, 4,330 recipes / 6,360 observation associations, and SVG/PDF/PNG/JPG exports with no browser errors in exercised flows.
+
+
+## Research update / Bilan — 2026-12-25
+- Working research inventory: 4,541 recipes / 6,605 indexed associations; 4,066 reviewed documentary records; 1,007 reference directories or publications. Figures are research units, not independently authenticated events.
+- Public download remains v2026.12.23 (4,330 recipes / 6,360 indexed observations). No new archive, application binary or private source imagery is distributed.
+- Historical source recovery, original photography, local-language archives, attribution and duplicate verification continue. Unresolved or incomplete cases remain separate from any new accepted geometry.
+- The public documentation now explains safe fresh-folder installation, checksum verification, personal-data backup limits and public correction tickets.

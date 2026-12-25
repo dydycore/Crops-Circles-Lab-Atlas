@@ -11,7 +11,7 @@
 
 An independent international crop circle research project, historical agroglyph archive, geometric reconstruction studio and evidence-based reference for the study of mysterious field formations.
 
-[**Start / Installation**](#install-and-start) · [**Download full application**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip) · [**Windows launcher**](START-CROPS-CIRCLE.cmd) · [**Public sources**](Documentation-publique/SOURCES.md) · [**License**](LICENSE.md) · [**Download project documentation**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [**Français**](README.fr.md) · [Report a correction](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
+[**Start / Installation**](#install-and-start) · [**Download full application**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip) · [**Windows launcher**](START-CROPS-CIRCLE.cmd) · [**Public sources**](Documentation-publique/SOURCES.md) · [**License**](LICENSE.md) · [**Download project documentation**](https://github.com/dydycore/Crops-Circles-Lab-Atlas/archive/refs/heads/main.zip) · [Application releases](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases) · [**Français**](README.fr.md) · [Report a correction (public GitHub issue)](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)
 
 </div>
 
@@ -33,9 +33,15 @@ https://github.com/user-attachments/assets/f6986cc5-0879-4d85-b4f8-84d86b0dc94f
 
 **Contents:** [Quick start](#install-and-start) · [Application and screenshots](#discover-the-crops-circle-application) · [Research methodology](#research-methodology) · [Progress and objectives](#progress-and-objectives) · [Sources and documentation](#explore-more) · [Contribute](#contribute-to-a-better-atlas)
 
-### Research update — 23 December 2026
+### Research update — 25 December 2026
 
-The working research inventory now contains **4,471 geometric recipes and 6,534 indexed associations**. These are internal research counts, not a claim of 6,534 independent field events. The public release dated 23 December includes the new interface and the verified public dataset of **4,330 recipes / 6,360 indexed observations**. New private research is intentionally excluded.
+The working research inventory now contains **4,541 geometric recipes and 6,605 indexed associations**, with **4,066 documentary records reviewed** and **1,007 reference directories or publications indexed**. Compared with the 23 December working snapshot, this is +70 recipes and +71 indexed associations, not 71 newly authenticated physical events.
+
+The downloadable application remains **v2026.12.23 — 4,330 recipes / 6,360 indexed observations**. This 25 December update is documentation only; the ZIP, interface, video and release citation remain unchanged. Unpublished reconstructions, source images and uncertain cases are not distributed. Recent research has focused on historical press photography, archival source recovery, deduplication and attribution checks. A source recovered for an existing record is not a new motif; an unresolved case is kept for further review, outside the counts.
+
+### Previous working snapshot — 23 December 2026
+
+The working research inventory contained **4,471 geometric recipes and 6,534 indexed associations**. These are internal research counts, not a claim of 6,534 independent field events. The public release dated 23 December includes the new interface and the verified public dataset of **4,330 recipes / 6,360 indexed observations**. New private research is intentionally excluded.
 
 - A first documentary reconciliation of Crop Circle Center covers 7,144 of 7,151 period-level notices (the publisher's headline is 7,153). The seven unlocated identities and two headline-count discrepancies remain unresolved.
 - All 639 expansion assertions from MYTbrain have received a first cross-check: 477 resolved for that review, 124 held pending evidence and 38 requiring final checks. These are assertions, not new formations.
@@ -57,14 +63,35 @@ Private analytical reconstructions, source media and records with unresolved red
 
 ### Install with PowerShell — copy and paste
 
-Open PowerShell and paste these commands (use a new destination folder if you already have an older installation):
+Open PowerShell and paste these commands. They create a fresh, uniquely named installation folder, confirm the official SHA-256 and stop on download or extraction failure. An existing installation is never overwritten.
 
 ```powershell
-$zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-2026-12-23.zip"
-$dest = Join-Path $HOME "Crop-Circle-Lab-Atlas"
-Invoke-WebRequest "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip" -OutFile $zip
-Expand-Archive -LiteralPath $zip -DestinationPath $dest
-& (Join-Path $dest "START-CROPS-CIRCLE.cmd")
+& {
+  $ErrorActionPreference = 'Stop'
+  $id = [guid]::NewGuid().ToString('N').Substring(0,8)
+  $zip = Join-Path $env:TEMP "Crop-Circle-Lab-Atlas-$id.zip"
+  $dest = Join-Path $HOME "Crop-Circle-Lab-Atlas-2026-12-23-$id"
+  if ((Test-Path -LiteralPath $dest) -or (Test-Path -LiteralPath $zip)) {
+    throw "Destination already exists / Destination déjà utilisée."
+  }
+  try {
+    Invoke-WebRequest -Uri "https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/download/v2026.12.23/Crop-Circle-Lab-Atlas-2026-12-23.zip" -OutFile $zip -ErrorAction Stop
+    if ((Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash -ne "3D00A2E268C680A8C9D25619C46894903D9004687994CA41E4E498FC23BCDE5D") {
+      throw "Checksum mismatch / Empreinte SHA256 incorrecte."
+    }
+    Expand-Archive -LiteralPath $zip -DestinationPath $dest -ErrorAction Stop
+    $start = Join-Path $dest "START-CROPS-CIRCLE.cmd"
+    $app = Join-Path $dest "CROPS-CIRCLE\CROPS-CIRCLE.html"
+    if (!(Test-Path -LiteralPath $start -PathType Leaf) -or !(Test-Path -LiteralPath $app -PathType Leaf)) {
+      throw "Incomplete archive / Archive incomplète."
+    }
+    & $start
+  } finally {
+    if (Test-Path -LiteralPath $zip -PathType Leaf) {
+      Remove-Item -LiteralPath $zip -ErrorAction Stop
+    }
+  }
+}
 ```
 
 ### macOS / Linux
@@ -84,7 +111,7 @@ Open the HTML from that new folder. (The Windows CMD launcher is not needed.)
 - About 100 MB download; allow 250 MB free storage for extraction.
 - Keep the application HTML and the two PDFs in their original folder.
 - Catalogue and geometry work locally; linked web references need internet.
-- Back up personal notes and variants before changing browser or computer.
+- **Before upgrading:** keep your previous folder and browser profile. Use the application’s save icon to save your personal data into a copy of the HTML. Keep that saved copy separately; it also contains its own catalogue version. Do not overwrite the new release with the old HTML. A controlled check using synthetic favorites, a note and a variant confirmed that the saved HTML data could be reopened in an isolated profile for this version; automatic migration to a different catalogue version has not been verified. Browser/site storage alone is not a dependable backup across profiles or devices.
 - The GitHub **Code → Download ZIP** archive contains documentation and launchers only. Use the [official application release](https://github.com/dydycore/Crops-Circles-Lab-Atlas/releases/tag/v2026.12.23) for the complete catalogue.
 - See the [application licence](APPLICATION-LICENSE.md) and [repository rights notice](LICENSE.md). Personal non-commercial use only; no redistribution under the project's proprietary licence.
 
@@ -215,7 +242,7 @@ For a specific claim, add the motif or observation ID, the original source autho
 
 Use the versioned release rather than a changing branch when comparing results. Note the version, record ID and the settings or transformations used in any exported reconstruction.
 
-**Correction workflow:** [Open an issue](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new) with the current value, proposed correction, evidence link, relevant record ID and release version. Describe uncertainty explicitly. Please do not publish private information, copyrighted imagery without permission, or unsupported allegations. A proposed correction is not automatically accepted: it is checked against the source, existing occurrences and related geometry before inclusion in a reviewed future snapshot. Previous release citations remain available for comparison; do not treat a work-in-progress as a published change.
+**Correction workflow:** [Open a public GitHub issue](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new) with the current value, proposed correction, evidence link, relevant record ID and release version. Describe uncertainty explicitly. GitHub issues are public and posting requires an account. Do not include personal contact details, private records, copyrighted imagery without permission, or unsupported allegations. Link to publicly available evidence instead. A proposed correction is not automatically accepted: it is checked against the source, existing occurrences and related geometry before inclusion in a reviewed future snapshot. Previous release citations remain available for comparison; do not treat a work-in-progress as a published change.
 
 ## Progress and objectives
 
@@ -256,7 +283,7 @@ The counts above correspond to different project units. They must not be added t
 
 ## Contribute to a better atlas
 
-Have an original photograph, measured plan, newspaper report, historical source, or a correction to an existing formation? **Open an [issue](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)** with the date, site, source, relevant record ID, and what the evidence establishes. If a photograph is not yours, provide the original URL, photographer's name and licence rather than uploading it.
+Have an original photograph, measured plan, newspaper report, historical source, or a correction to an existing formation? **Open a [public GitHub issue](https://github.com/dydycore/Crops-Circles-Lab-Atlas/issues/new)** with the date, site, source, relevant record ID, and what the evidence establishes. If a photograph is not yours, provide the original URL, photographer's name and licence rather than uploading it.
 
 Corrections, documented human cases and conflicting evidence are welcome. Acknowledging uncertainty is part of the project, not a weakness. French and English contributions are welcome.
 
